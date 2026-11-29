@@ -1,0 +1,368 @@
+﻿Program=[Retail],Distributor View=[Sourcing],View By=[ASIN],Countries=[AE],Businesses=[Truebell Marketing & Trading LLC],Locale=[en_AE],Currency=[AED],Reporting Range=[Day],Viewing Range=[02/09/2026 - 02/09/2026],Report Updated=[06/10/2026]
+ASIN,"Product Title",Brand,"Vendor Confirmation %","Net Received","Net Received Units","Open Purchase Order Quantity","Receive Fill %","Overall Vendor Lead Time (days)","Aged 90+ Days Sellable Inventory","Aged 90+ Days Sellable Units","Sellable On Hand Inventory","Sellable On Hand Units","Unsellable On Hand Inventory","Unsellable On Hand Units"
+B086T3NHS1,"Yakult health Foods Pack of 5 Non-Fat Probiotic Drink 80 ml",Yakult,"0.00%","AED 11,766.80",460,0,"0.00%",4.31,AED 0.00,0,"AED 11,766.81",460,AED 0.00,0
+B0BG5RDBZG,"President Shredded Cheddar Cheese 200g",UNKNOWN,"0.00%","AED 8,400.00",560,0,"0.00%",3.21,AED 0.00,0,"AED 14,100.01",940,AED 0.00,0
+B094NDJL6G,"President Mozzarella Cheese, 450g - Pack of 1",UNKNOWN,"0.00%","AED 4,096.00",128,0,"0.00%",2.67,AED 0.00,0,"AED 6,176.01",193,AED 0.00,0
+B0BG5VCS9B,"President Natural Mozzarella & Kashkaval Cheese 400g",UNKNOWN,"0.00%","AED 1,800.00",60,0,"0.00%",2.58,AED 0.00,0,"AED 2,160.00",72,AED 0.00,0
+B07V4S3CXG,"President Burger Cheese Slice, 200g - Pack of 1",UNKNOWN,"0.00%","AED 1,404.00",108,0,"0.00%",4.58,AED 0.00,0,"AED 3,536.00",272,AED 0.00,0
+B07P67Q961,"Kikkoman Soy Sauce, 600 ml",UNKNOWN,"0.00%",AED 998.26,37,72,"0.00%",8.97,AED 0.00,0,"AED 2,751.96",102,AED 0.00,0
+B07DPSZW8K,"Rubicon No Added Sugar Mango Juice 1L | 100% Fruit Juice with Vitamin C | No Preservatives or Artificial Colours | Vegan & Vegetarian Friendly | Perfect for Mocktails & Cocktails | Made in Canada",Rubicon,"100.00%",AED 866.64,69,0,"100.00%",9.03,AED 138.16,11,"AED 1,180.64",94,AED 0.00,0
+B00IWLJ7W6,"Sugar Free Natura, Drops 10ml | Low Calorie Sugar Substitute | 100% Safe","Sugar Free","0.00%",AED 832.83,69,224,"0.00%",9.00,AED 856.97,71,"AED 6,867.84",569,AED 0.00,0
+B0DNDZVN9Y,"The Original Waffle Co Belgian Style Waffles, 200 g","Waffle Co.","0.00%",AED 808.32,48,0,"0.00%",5.90,AED 0.00,0,AED 791.48,47,AED 0.00,0
+B0BG5WQ4DV,"President 4 Cheeses 400g",UNKNOWN,"0.00%",AED 640.00,20,20,"0.00%",5.90,AED 0.00,0,"AED 2,752.00",86,AED 0.00,0
+B018AW7VH4,"Granarolo Mascarpone 250 gms",UNKNOWN,"0.00%",AED 572.88,12,0,"0.00%",5.25,AED 0.00,0,"AED 1,336.72",28,AED 0.00,0
+B0BQJBTQVR,"Rubicon 100% Natural Organic Coconut Water - 330ml | No Added Sugar | Hydrating Electrolyte Drink with Essential Nutrients | Vegan & Vegetarian Friendly | Not from Concentrate | USDA Organic Certified",Rubicon,"100.00%",AED 541.07,61,84,"0.00%",8.98,AED 0.00,0,AED 594.29,67,AED 0.00,0
+B077PSYKD9,"Zanetti Parmigiano Reggiano Cheese 150g",UNKNOWN,"0.00%",AED 506.00,20,0,"0.00%",5.25,AED 0.00,0,"AED 46,779.75","1,849",AED 0.00,0
+B07NF8B82T,"Power Root Alitea 3In1 Classic Ginger Tea 20g",Alitea,"0.00%",AED 503.80,20,260,"0.00%",7.35,AED 0.00,0,"AED 1,234.31",49,AED 0.00,0
+B07NF7P837,"Kewpie Roasted Sesame Dressing 210 gms",Kewpie,"0.00%",AED 498.96,24,648,"0.00%",15.83,AED 754.65,39,"AED 9,157.33",444,AED 19.35,1
+B073345RVH,"Sugar Free Green Stevia Jar, 200 g | 100% Plant-based Natural Sweetener | Equivalent to Sweetness from 1Kg Sugar | 100% Natural Stevia leaves","Sugar Free","100.00%",AED 446.04,36,216,"19.05%",7.33,AED 0.00,0,"AED 2,824.92",228,AED 0.00,0
+B07P67PP9C,"Sugar Free Green Stevia Sticks, 50 Pieces | 100% Plant-based Natural Sweetener | Equivalent to Sweetness from 1Kg Sugar | 100% Natural Stevia leaves | 50g","Sugar Free","0.00%",AED 413.20,40,80,"0.00%",7.35,AED 0.00,0,AED 971.02,94,AED 0.00,0
+B0C2HLPDTM,"Sugar Free D'lite Hazelnut Chocolate Bar 80g","Sugar Free","100.00%",AED 371.88,36,156,"0.00%",3.25,AED 0.00,0,"AED 1,859.40",180,AED 0.00,0
+B0DVZ7HC41,"The Original Waffle Co. Waffle English Style 130 g, Thailand","The Original Waffle Co.","0.00%",AED 329.10,30,0,"0.00%",4.57,AED 0.00,0,AED 318.13,29,AED 0.00,0
+B07NF7L3C1,"Kikkoman Teriyaki Sauce 250 ml",Kikkoman,"100.00%",AED 270.36,12,64,"0.00%",21.08,AED 0.00,0,AED 698.43,31,AED 0.00,0
+B0C2HJFDTD,"Sugar Free D'Lite Dark Chocolate | Cocoa Rich Dark Chocolate Bar | 80g | No Added Sugar | Naturally Sweetened with Stevia","Sugar Free","0.00%",AED 247.92,24,0,"0.00%",5.92,AED 10.33,1,"AED 4,524.54",438,AED 0.00,0
+B07NF64QD2,"Kewpie Sesame Soy Sauce Dressing 210 ml",Kewpie,"0.00%",AED 247.08,12,0,"0.00%",15.83,AED 406.14,21,"AED 1,681.47",83,AED 20.59,1
+B0871CF4G6,"Olympus Greek Lactose Free Strained Yogurt 2% Fat 150 gms","Amazon Fresh","0.00%",AED 219.48,12,0,"0.00%",5.25,AED 0.00,0,AED 219.48,12,AED 0.00,0
+B0DDJPZ2VP,"Sugar Free D’lite Choco Almonds 50g","Sugar Free","0.00%",AED 198.24,24,24,"0.00%",5.92,AED 0.00,0,"AED 1,387.68",168,AED 0.00,0
+B07DPTCGZY,"Rubicon No Added Sugar Guanabana Soursop Juice 1L | 100% Fruit Juice with Vitamin C | No Preservatives or Artificial Colours | Vegan Friendly | Perfect for Mocktails & Cocktails | Made in Canada",UNKNOWN,"100.00%",AED 193.32,12,0,"0.00%",7.33,AED 0.00,0,"AED 1,739.88",108,AED 0.00,0
+B002E2LNH6,"Ryvita Dark Rye Crispbreads, 250 G",UNKNOWN,"100.00%",AED 192.75,15,12,"100.00%",9.00,AED 0.00,0,"AED 2,171.65",169,AED 0.00,0
+B00JF7IF9W,"Ponti Balsamico DI Modena Vinegar, 5 Ltr",Ponti,"100.00%",AED 168.20,2,0,"100.00%",7.50,AED 152.90,2,AED 741.60,9,AED 0.00,0
+B07DPSQFTB,"Rubicon No Added Sugar Guava Juice 1L | 100% Fruit Juice with Vitamin C | No Preservatives or Artificial Colours | Vegan & Vegetarian Friendly | Perfect for Mocktails & Cocktails | Made in Canada",Rubicon,"0.00%",AED 125.40,12,36,"0.00%",7.33,AED 0.00,0,"AED 3,542.55",339,AED 0.00,0
+B0C7KQC337,"Sugar Free D'lite Dark Chocolate | Orange Dark Chocolate Bar | 80g | No Added Sugar | Naturally Sweetened with Stevia","Sugar Free","100.00%",AED 123.96,12,0,"0.00%",5.92,AED 0.00,0,"AED 1,900.72",184,AED 0.00,0
+B0C7KQ7V93,"Sugar Free D'lite Dark Chocolate | Quinoa & Almond Dark Chocolate Bar | 80g | No Added Sugar | Naturally Sweetened with Stevia","Sugar Free","0.00%",AED 123.96,12,0,"0.00%",5.92,AED 0.00,0,AED 712.77,69,AED 0.00,0
+B073TZKNQ6,"Ryvita Thins 3 Cheese Flatbreads, 125g",Ryvita,"0.00%",AED 106.86,6,0,"0.00%",7.33,AED 0.00,0,AED 106.86,6,AED 0.00,0
+B0CD5VL3C6,"Sugar Free D'lite Dark Chocolate | Orange Dark Chocolate Bar | 40g | No Added Sugar | Naturally Sweetened with Stevia","Sugar Free","0.00%",AED 88.16,16,192,"0.00%",9.13,AED 0.00,0,AED 143.26,26,AED 0.00,0
+B0CD5W33T3,"Sugar Free D'lite Dark Chocolate | Quinoa & Almond Dark Chocolate Bar | 40g | No Added Sugar | Naturally Sweetened with Stevia","Sugar Free","0.00%",AED 55.10,10,0,"0.00%",9.00,AED 0.00,0,AED 77.14,14,AED 0.00,0
+B07NF7F54S,"Clovis Whole Grain Mustard, 200 G",Clovis,"100.00%",AED 52.85,5,96,"0.00%",9.00,AED 0.00,0,AED 73.99,7,AED 0.00,0
+B07NF7XT4Y,"Kewpie Mayonnaise Japanese Style 310 gms",Kewpie,"0.00%",AED 44.40,2,"1,279","0.00%",8.50,AED 0.00,0,"AED 33,411.03","1,505",AED 0.00,0
+B0CTK5HM5D,"FALAK BROWN ORGANIC 1.5 KG- OFFER PROMO",FALAK,"0.00%",AED 25.23,1,0,"0.00%",9.00,"AED 1,330.52",58,"AED 1,355.75",59,AED 0.00,0
+B00KIJXGHM,"Sugar Free Natura, 100 Pellets | Sweet like Sugar |100% Safe | 8.5g","Sugar Free","0.00%",AED 7.23,1,0,"0.00%",9.00,AED 0.00,0,AED 202.44,28,AED 0.00,0
+B0FJFN1LMK,"Noug Long Life Strawberry Flavored Camel Milk 230 ml",UNKNOWN,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 111.35,17,AED 0.00,0
+B0FJFKYZ88,"Noug Long Life Chocolate Flavored Camel Milk 125 ml",UNKNOWN,"0.00%",AED 0.00,0,18,"0.00%",0.00,,,,,,
+B0FJFKSMNH,"Noug Long Life Plain Camel Milk 310 ml",UNKNOWN,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 180.55,23,AED 0.00,0
+B0FJFKLPHS,"NOUG Camel Milk Chocolate Drink 230ml | Chocolate Flavoured Camel Milk Beverage for Kids & Family | Ready to Drink Milk Beverage",UNKNOWN,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 111.35,17,AED 0.00,0
+B0FJFJWQWY,"Noug Kids Long Life Plain Camel Milk 125 ml",UNKNOWN,"0.00%",AED 0.00,0,18,"0.00%",0.00,AED 0.00,0,AED 3.28,1,AED 0.00,0
+B0FGYBSQDY,"La Boulangère Plain Crustless Sandwich Bread 500g – No-Crust White Bread – Kid-Friendly & Ideal for Lunchboxes","La Boulangère","0.00%",AED 0.00,0,8,"0.00%",0.00,,,,,,
+B0FGYBFCW3,"La Boulangère Plain Sandwich Bread 550g – Soft White Sliced Bread – Ideal for Daily Sandwiches & Toast","La Boulangère","0.00%",AED 0.00,0,20,"0.00%",0.00,,,,,,
+B0FGYBCXS9,"La Boulangère Brioche Muffin Nature x5 250g – French Style Muffins – Light, Fluffy & Individually Wrapped","La Boulangère","0.00%",AED 0.00,0,10,"0.00%",0.00,,,,,,
+B0FGYB9R2Y,"Essentially Collagen Tropical Lime Fresh Juice 250 ml",Essentially,"0.00%",AED 0.00,0,4,"0.00%",0.00,,,,,,
+B0FGYB23Z2,"La Boulangère Wholemeal Sandwich Bread 550g – Whole Wheat Sliced Bread – High Fibre & Healthy French Bakery Style","La Boulangère","0.00%",AED 0.00,0,20,"0.00%",0.00,,,,,,
+B0DZ6XFZQJ,"Filli Zafran Tea Premium Signature Blend, 25 Teabags",Filli,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 643.50,33,AED 0.00,0
+B0DZ6VRSTB,"Filli Signature Green Tea Bag 50 g",Filli,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 78.00,4,AED 0.00,0
+B0DZ6TRYRP,"Filli Karak Masala Chai 300 g",Filli,"0.00%",AED 0.00,0,,"0.00%",0.00,"AED 2,516.00",74,"AED 7,820.01",230,AED 0.00,0
+B0DYP7KRTS,"Finer Things Orgnic xtra Vrgn Ccont Oil 200ml",UNKNOWN,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 546.00,26,AED 0.00,0
+B0DYP767NX,"Finer Things Orgnic Virgin Ccont Oil 500ml",UNKNOWN,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 456.00,12,AED 456.00,12,AED 0.00,0
+B0DYP6P316,"Finer Things Orgnic Ccont Milk Regular 400ml",UNKNOWN,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 190.32,24,AED 0.00,0
+B0DYP4KNH3,"Finer Things Orgnic xtra Vrgn Ccont Oil 500ml",UNKNOWN,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 506.00,11,AED 506.00,11,AED 0.00,0
+B0DYP2WFK6,"Finer Things Orgnic Virgin Ccont Oil 200ml",UNKNOWN,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 396.00,24,"AED 1,155.00",70,AED 0.00,0
+B0DYP2M3K6,"Finer Things Orgnic Ccont Milk Cream 400ml",UNKNOWN,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 40.65,5,AED 97.56,12
+B0DXKW588L,"Rubicon Sparkling Spring Water - 4 x 500 ml | Strawberry Kiwi | Made with Real Fruit Juice |With Added Vitamins & Green Tea Extract | No Added Sugar | Under 15 Calories | Vegan & Vegetarian Friendly",Rubicon,"0.00%",AED 0.00,0,4,"0.00%",0.00,,,,,,
+B0DXKVK33L,"Rubicon Sparkling Spring Water - 4 x 500 ml | Black Cherry & Raspberry | Made with Real Fruit Juice | With Added Vitamins & Green Tea Extract | No Added Sugar | Under 15 Calories | Vegan Friendly",Rubicon,"0.00%",AED 0.00,0,4,"0.00%",0.00,,,,,,
+B0DXKSBJZ6,"Rubicon Sparkling Spring Water - 4 x 500 ml | Pineapple Passion | Made with Real Fruit Juice | With Added Vitamins & Green Tea Extract | No Added Sugar | Under 15 Calories | Vegan Friendly",Rubicon,"0.00%",AED 0.00,0,4,"0.00%",0.00,,,,,,
+B0DXFS5956,"Rubicon No Added Sugar Cranberry Juice 4 x 1L | 100% Fruit Juice with Vitamin C | No Preservatives or Artificial Colours | Vegan Friendly | Perfect for Cocktails and Smoothies | Made in Canada",Rubicon,"0.00%",AED 0.00,0,20,"0.00%",0.00,,,,,,
+B0DVZ612VB,"Lat-Bri Mozzarelline Cheese Doypack 150 g, Italy",Lat-Bri,"0.00%",AED 0.00,0,1,"0.00%",0.00,,,,,,
+B0DVZ3M5SN,"Svalya Cottage Cheese Classic 9% 450 g, Lithuania",Svalya,"0.00%",AED 0.00,0,39,"0.00%",0.00,,,,,,
+B0DSPTTWXS,"Rubicon 100% Natural Organic Coconut Water - 330ml, Pack of 4 | No Added Sugar | Hydrating Electrolyte Drink with Essential Nutrients | Vegan Friendly | Not from Concentrate | USDA Organic Certified",Rubicon,"0.00%",AED 0.00,0,8,"0.00%",0.00,,,,,,
+B0DMDWB86H,"YOGABAR Muesli - Dark Chocolate & Cranberry 500gm",UNKNOWN,"0.00%",AED 0.00,0,1,"0.00%",0.00,,,,,,
+B0DM67VZQ1,"YOGABAR Choco Cereal 1345 gm",UNKNOWN,"0.00%",AED 0.00,0,14,"0.00%",0.00,,,,,,
+B0DGQZ417F,"Rubicon Organic Coconut Milk - 1L | 100% Plant-Based, Non-Dairy & Lactose-Free | No Added Sugar | Suitable for Vegans & Vegetarians | Perfect for Smoothies, Breakfast & Coffee | USDA Organic Certified",Rubicon,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 120.26,7,AED 0.00,0
+B0DDJRLS7D,"Sugar Free D'lite Cashew Cookies 80g","Sugar Free","0.00%",AED 0.00,0,6,"0.00%",0.00,,,,,,
+B0DDJQYTV5,"Sugar Free D’lite 3 in 1 Instant Coffee French Vanilla Cappuccino 180g (18g x 10 pieces)","Sugar Free","0.00%",AED 0.00,0,52,"0.00%",0.00,,,,,,
+B0DDJP628W,"Sugar Free D’lite Granola Bars Oats with Roasted Almonds 180g (30g x 6 pieces)","Sugar Free","0.00%",AED 0.00,0,24,"0.00%",0.00,AED 464.85,45,"AED 1,074.32",104,AED 0.00,0
+B0DDJP3Y9T,"Sugar Free D’lite Chocolate Minis 150g","Sugar Free","100.00%",AED 0.00,0,239,"0.00%",0.00,AED 0.00,0,"AED 14,052.31",930,AED 0.00,0
+B0DDJNWBJR,"Sugar Free D’lite Granola Chocolate with Hazelnut 450g","Sugar Free","0.00%",AED 0.00,0,216,"0.00%",0.00,AED 0.00,0,AED 423.92,28,AED 0.00,0
+B0DDJM8WF8,"Sugar Free D’lite Granola Almond with Pumpkin Seeds 450g","Sugar Free","100.00%",AED 0.00,0,470,"0.00%",0.00,AED 0.00,0,AED 15.14,1,AED 0.00,0
+B0DDJM1T1Q,"Sugar Free D’lite Granola Bars Oats with Chocolate 180g (30g x 6 pieces)","Sugar Free","0.00%",AED 0.00,0,161,"0.00%",0.00,,,,,,
+B0D31YPH5X,"Essentially Wake Me Shot 80ml (UAE)",UNKNOWN,"0.00%",AED 0.00,0,6,"0.00%",0.00,,,,,,
+B0D31XJ3KQ,"Essentially Hit Me Shot 80ml (UAE)",UNKNOWN,"0.00%",AED 0.00,0,5,"0.00%",0.00,,,,,,
+B0CWTP946Q,"YOGABAR Choco Cereals Moons & Stars 345 gm",UNKNOWN,"0.00%",AED 0.00,0,2,"0.00%",0.00,,,,,,
+B0CTTJY244,"FALAK EXTREME 5 KG -OFFER PROMO",Falak,"0.00%",AED 0.00,0,21,"0.00%",0.00,,,,,,
+B0CQ5CMHX8,"Chazz Kettle Chips Carolina Reaper 50g",UNKNOWN,"0.00%",AED 0.00,0,34,"0.00%",0.00,,,,,,
+B0CQ5BT5VZ,"Chazz Kettle Chips Flaming Ghost 50g",UNKNOWN,"0.00%",AED 0.00,0,42,"0.00%",0.00,,,,,,
+B0CKXB1D22,"Kikkoman Oyster Sauce 245G",Kikkoman,"0.00%",AED 0.00,0,18,"0.00%",0.00,,,,,,
+B0CHJ9M2MV,"Sunfeast Dark Fantasy Fantastik Vanilla Crème 150 gms",Sunfeast,"0.00%",AED 0.00,0,1,"0.00%",0.00,,,,,,
+B0CHJ7JNTZ,"Sunfeast Dark Fantasy Fantastik Hazelnut Creme 150 gms",Sunfeast,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 57.60,6,AED 0.00,0
+B0CHJ6ZWXJ,"Sunfeast Dark Fantasy Fantastik Choco Mocha Crème 150 gms",Sunfeast,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 44.15,5,AED 79.47,9,AED 0.00,0
+B0CGPWW27Z,"Sugar Free D'lite Nutty Almond Cookies | No Added Sugar | Naturally Sweetened with Stevia | 150g","Sugar Free","0.00%",AED 0.00,0,,"0.00%",0.00,AED 999.46,121,"AED 2,461.48",298,AED 0.00,0
+B0CGPWD4W7,"Sugar Free D’lite Choco Chip Cookies | No Added Sugar | Naturally Sweetened with Stevia | 150g","Sugar Free","0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 272.58,33,AED 0.00,0
+B0CGPVKKBJ,"Sugar Free D'Lite Smooth Cocoa Hazelnut Choco Spread 300g","Sugar Free","0.00%",AED 0.00,0,403,"0.00%",0.00,,,,,,
+B0CGPV2WV3,"Sugar Free D’lite Hazelnut Crunchy Spread | No Added Sugar | Naturally Sweetened with Stevia | Guilt Free Indulgence | 300g","Sugar Free","100.00%",AED 0.00,0,144,"0.00%",0.00,AED 0.00,0,AED 234.09,17,AED 0.00,0
+B0CG9W53H2,"Sugar Free D'lite Cocoa Rich Chocolate Bar 80g (Pack of 2)","Sugar Free","100.00%",AED 0.00,0,48,"0.00%",0.00,AED 0.00,0,"AED 1,390.55",137,AED 0.00,0
+B0CFV8DRG6,"Rubicon No Added Sugar Red Grape Juice 1L | 100% Fruit Juice with Vitamin C | No Preservatives or Artificial Colours | Vegan & Vegetarian Friendly | Perfect for Mocktails & Cocktails | Made in Canada",Rubicon,"100.00%",AED 0.00,0,12,"100.00%",0.00,AED 0.00,0,"AED 1,263.24",87,AED 0.00,0
+B0CD5W1RTQ,"Sugar Free D'Lite Dark Chocolate | Cocoa Rich Dark Chocolate Bar | 40g | No Added Sugar","Sugar Free","0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,"AED 3,041.52",552,AED 0.00,0
+B0C7KNZQKY,"Sugar Free D'lite Dark Chocolate | Vanilla Dark Chocolate Bar | 80g | No Added Sugar | Naturally Sweetened with Stevia","Sugar Free","0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 247.92,24,AED 0.00,0
+B0BZPY72F6,"Complan Nutrition and Health Drink No Added Sugar Chocolate 400g For Kids, Packed with power of 100% Milk Protein and contains 23 Vital Nutrients",Complan,"0.00%",AED 0.00,0,24,"0.00%",0.00,AED 0.00,0,"AED 3,559.57",211,AED 0.00,0
+B0BV35ZL5K,"Drip Colina x5 Sachets",UNKNOWN,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 230.70,6,AED 0.00,0
+B0BQ2916TY,"SUN FEAST Mom's Magic Butter Cookies 10pcs 750g",UNKNOWN,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 422.51,23,AED 442.46,24,AED 0.00,0
+B0BHDJY3RH,"Chazz Kettle Chips Jalapeno Habanero 50g",UNKNOWN,"0.00%",AED 0.00,0,44,"0.00%",0.00,,,,,,
+B0BF59QHQH,"Kewpie Chilli Mayo 310ml",UNKNOWN,"100.00%",AED 0.00,0,29,"42.86%",0.00,,,,,,
+B0BDFMZTJL,"Rubicon No Added Sugar Cranberry Juice 1L | 100% Fruit Juice with Vitamin C | No Preservatives or Artificial Colours | Vegan Friendly | Perfect for Cocktails and Smoothies | Made in Canada",Rubicon,"0.00%",AED 0.00,0,"1,296","0.00%",0.00,AED 0.00,0,"AED 5,512.51",441,AED 0.00,0
+B0BDFLKYB5,"Rubicon 100% Natural Organic Coconut Water - 1L | No Added Sugar | Hydrating Electrolyte Drink with Essential Nutrients | Vegan & Vegetarian Friendly | Not from Concentrate | USDA Organic Certified",Rubicon,"0.00%",AED 0.00,0,"2,264","0.00%",0.00,AED 0.00,0,"AED 77,754.68","4,235",AED 0.00,0
+B0BB8RRH4M,"Punjab Kingg (Blue) 1121 Premium Basmati Rice 5 Kg","Punjab Kingg","0.00%",AED 0.00,0,4,"0.00%",0.00,,,,,,
+B0B54Q39YT,"San Carlo Lime & Pink Pepper Flavor Potato Chips 150 g",UNKNOWN,"0.00%",AED 0.00,0,16,"0.00%",0.00,,,,,,
+B09TJVCPLW,"Juan Valdez Volcan Whole Bean Coffee, Espresso Roast 454g - Premium Colombian Coffee","Juan Valdez","0.00%",AED 0.00,0,40,"0.00%",0.00,AED 0.00,0,"AED 1,393.27",19,AED 0.00,0
+B09QSZW76Y,"Rubicon Sparkling Spring Water - 500 ml | Black Cherry & Raspberry | Made with Real Fruit Juice | With Added Vitamins & Green Tea Extract | No Added Sugar | Under 15 Calories | Vegan Friendly",Rubicon,"0.00%",AED 0.00,0,3,"0.00%",0.00,,,,,,
+B09PVDBCDF,"Sunfeast Dark Fantasy Vanilla Creme, 75 g","Sunfeast Dark Fantasy","0.00%",AED 0.00,0,5,"0.00%",0.00,,,,,,
+B09HS5GWWR,"Rubicon Sparkling Spring Water - 500 ml | Pineapple Passion | Made with Real Fruit Juice | With Added Vitamins & Green Tea Extract | No Added Sugar | Under 15 Calories | Vegan & Vegetarian Friendly",Rubicon,"100.00%",AED 0.00,0,9,"0.00%",0.00,,,,,,
+B09FXNVS8G,"PRESIDENT BUTTER UNSALT100GM",UNKNOWN,"0.00%",AED 0.00,0,120,"0.00%",0.00,,,,,,
+B09DQ5RKHG,"Sunfeast Mom'S Magic Double Choco Chip Cookies 75 G",Sunfeast,"0.00%",AED 0.00,0,3,"0.00%",0.00,AED 0.00,0,AED 15.71,7,AED 0.00,0
+B09DQ4CD4F,"Sunfeast Dark Fantasy Bourbon, Classic Biscuit Made With Chocolate, 400gm",Sunfeast,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 262.40,32,AED 377.32,45,AED 0.00,0
+B09DQ3FJ24,"Sunfeast Dark Fantasy Big Choco Nut Fills, Original Filled Cookie with Nuts, 150gm",Sunfeast,"0.00%",AED 0.00,0,,"0.00%",0.00,"AED 2,608.59",267,"AED 3,335.51",335,AED 0.00,0
+B09DQ3F631,"Sunfeast Mom's Magic Cashew & Almond Cookies, Butter Biscuits, Favourite Baked 75gm",Sunfeast,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 128.51,71,AED 0.00,0
+B09DQ3BZMH,"Sunfeast Mom's Magic Rich Butter Cookies, Roasted Butter with Caramel Aroma Biscuits, Mom's Favourite Baked Cookies, 75gm",Sunfeast,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 33.30,18,AED 180.18,90,AED 0.00,0
+B09BLZ52BS,"Falak Super Basmati Rice, 5 kg",Falak,"0.00%",AED 0.00,0,14,"0.00%",0.00,,,,,,
+B099R8WQKS,"Koh-Kae Wasabi Coated Green Peas 85g",Koh-Kae,"0.00%",AED 0.00,0,36,"0.00%",0.00,,,,,,
+B097DVXCML,"Delba Three Grain Bread 500G (17.6Oz)",Delba,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 355.83,29,"AED 1,055.22",86,AED 0.00,0
+B097D11M6L,"Sugar Free Gold, 200 Sachets | Sweet like Sugar with Low Calories | 150g","Sugar Free","0.00%",AED 0.00,0,17,"0.00%",0.00,AED 0.00,0,"AED 1,858.68",108,AED 0.00,0
+B096TRZKR9,"Complan Nutrition and Health Drink Strawberry 400g for kids, Packed with power of 100% Milk Protein and contains 23 Vital Nutrients",Complan,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 666.45,45,"AED 1,051.51",71,AED 0.00,0
+B096TN3VRS,"Complan Nutrition and Health Drink Creamy Vanilla 400g for kids, Packed with power of 100% Milk Protein and contains 23 Vital Nutrients",Complan,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,"AED 1,762.39",119,AED 0.00,0
+B096TMPCSD,"Complan Nutrition and Health Drink Chocolate Flavour 400g for kids, Packed with power of 100% Milk Protein and contains 23 Vital Nutrients",Complan,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 973.50,66,AED 0.00,0
+B08TWRFGHS,"Sunfeast Dark Fantasy Choco Nut Fills, 75 g",UNKNOWN,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 139.92,33,AED 0.00,0
+B08QY347S4,"Rubicon 100% Natural Organic Coconut Water - 8 x 1L | No Added Sugar | Hydrating Electrolyte Drink with Essential Nutrients | Vegan Friendly | Not from Concentrate | USDA Organic Certified",Rubicon,"0.00%",AED 0.00,0,48,"0.00%",0.00,,,,,,
+B08Q28F2RV,"Kewpie Honey Mustard Sauce 130ml",UNKNOWN,"100.00%",AED 0.00,0,0,"0.00%",0.00,,,,,,
+B08MBYC8MY,"President Turkish Labneh 375Gm",UNKNOWN,"0.00%",AED 0.00,0,24,"0.00%",0.00,,,,,,
+B08LBFSDFG,"Koh-Kae Mixed Nuts With Roasted Coconut Chips, 85 gm",Koh-Kae,"0.00%",AED 0.00,0,24,"0.00%",0.00,,,,,,
+B08JM34ZR3,"Bioitalia, Organic Black Olive Spread, 180 grams",UNKNOWN,"0.00%",AED 0.00,0,36,"0.00%",0.00,,,,,,
+B08HLWJFFB,"La Boulangère Croissants 240g – Classic French Butter Croissants – Flaky & Golden – Ideal for Breakfast","La Boulangère","0.00%",AED 0.00,0,7,"0.00%",0.00,,,,,,
+B08HLV9LFV,"La Boulangère Sliced Brioche Loaf with Fresh Eggs 500g – Rich & Buttery French Bread – Great for Toast & Sandwiches","La Boulangère","0.00%",AED 0.00,0,14,"0.00%",0.00,,,,,,
+B08HLP8JN5,"La Boulangère 10 Milk Breads with Chocolate Chips 350g – Sweet French Brioche Snack – Perfect for Kids & On-the-Go","La Boulangère","0.00%",AED 0.00,0,22,"0.00%",0.00,,,,,,
+B08HK63DJ9,"La Boulangère Brioche Hot Dog Buns 6-Pieces 270 g","La Boulangère","0.00%",AED 0.00,0,18,"0.00%",0.00,,,,,,
+B08HK41WZY,"La Boulangère 4 Brioche Burger Buns 200g – Soft & Sweet Gourmet Buns – Perfect for Premium Burgers",UNKNOWN,"0.00%",AED 0.00,0,10,"0.00%",0.00,,,,,,
+B08HFHQGPK,"Kimball Oyster Sauce Bottle 510 g",Kimball,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 385.95,31,AED 581.83,46,AED 0.00,0
+B08FRTM5RP,"Kewpie Tartar Sauce 130ml",UNKNOWN,"0.00%",AED 0.00,0,1,"0.00%",0.00,,,,,,
+B08F489MHG,"Novo 12g Protein Wafer Strawberries & Cream Real Belgian White Chocolate Pack of 12",Novo,"0.00%",AED 0.00,0,12,"0.00%",0.00,,,,,,
+B089FWWJ8T,"KINDLYFE THE RAW DOUBLE CHOCOLATE CHUNK COOKIE 10 Counts",UNKNOWN,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 0.00,0,AED 56.52,9
+B0871C9QKZ,"Zanetti Pecorino Romano Cheese 200g",UNKNOWN,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,"AED 14,925.34",371,AED 0.00,0
+B0871C2ZC7,"Pik-nik Fresh Peelable Cheese Sticks Kids Twiller 80 gms",Pik-Nik,"0.00%",AED 0.00,0,42,"0.00%",0.00,,,,,,
+B086T4S3FD,"Svalya Reduced Fat Cottage Cheese, fat 9%, 250g",UNKNOWN,"0.00%",AED 0.00,0,84,"0.00%",0.00,,,,,,
+B086T4MVMX,"Svalya Cottage Cheese 15% Fat, 250g",UNKNOWN,"0.00%",AED 0.00,0,12,"0.00%",0.00,,,,,,
+B086T4MNKY,"Svalya Cottage Cheese 0.5%, 250g",UNKNOWN,"0.00%",AED 0.00,0,90,"0.00%",0.00,AED 0.00,0,"AED 1,252.56",51,AED 0.00,0
+B086T4MC6H,"Svalya Fat Free Cottage Cheese, 200g",UNKNOWN,"0.00%",AED 0.00,0,310,"0.00%",0.00,,,,,,
+B086T4LW25,"Cheese sticks ""SVALIA"" 40% (7 pcs.)",UNKNOWN,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 162.78,6,AED 0.00,0
+B086T4L53B,"Wyke Farms Red Leicester 200 gms",UNKNOWN,"0.00%",AED 0.00,0,12,"0.00%",0.00,,,,,,
+B086T4DGXY,"Svalya Medium Fat Cottage Cheese, 9% fat, 200g",UNKNOWN,"0.00%",AED 0.00,0,200,"0.00%",0.00,,,,,,
+B086T3RYQZ,"Wyke Farms Mature Cheddar 200g",UNKNOWN,"0.00%",AED 0.00,0,1,"0.00%",0.00,,,,,,
+B086T3R2J8,"Glenstal Extra Mature Col. Cheddar 200g",UNKNOWN,"0.00%",AED 0.00,0,1,"0.00%",0.00,,,,,,
+B086T3PZGX,"Svalya Sour Cream 22% Milk Fat, 200g",UNKNOWN,"0.00%",AED 0.00,0,96,"0.00%",0.00,,,,,,
+B085GZMKN6,"AASHIRVAAD ATTA with Multigrain and Fenugreek 2.2kg",AASHIRVAAD,"0.00%",AED 0.00,0,758,"0.00%",0.00,AED 0.00,0,AED 135.27,9,AED 0.00,0
+B084ZS2X2W,"Juan Valdez Freeze Dried Instant Coffee Hazelnut Flavored, 95g Jar, 100% Colombian Coffee",UNKNOWN,"0.00%",AED 0.00,0,204,"0.00%",0.00,AED 0.00,0,"AED 1,661.79",39,AED 0.00,0
+B084ZS1VQ2,"Juan Valdez Freeze Dried Instant Coffee Dulce de Leche (Caramel) Flavored, 95g Jar, 100% Colombian Coffee","Juan Valdez","100.00%",AED 0.00,0,24,"0.00%",0.00,,,,,,
+B084GSPJ9B,"Sacla Chargrilled Peppers, 290 gm",Sacla,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 32.06,1,AED 888.07,26,AED 0.00,0
+B084GN263P,"Nissin Japanese Style Chicken Cup Noodles, 67 G",Nissin,"100.00%",AED 0.00,0,13,"0.00%",0.00,AED 0.00,0,AED 378.84,84,AED 0.00,0
+B084GN21LN,"AASHIRVAAD IODISED SALT 1 KG",AASHIRVAAD,"0.00%",AED 0.00,0,20,"0.00%",0.00,,,,,,
+B084GN18YZ,"BLUE DRAGON SWEET THAI CHILI DIPPING SAUCE","Blue Dragon","0.00%",AED 0.00,0,,"0.00%",0.00,AED 38.43,3,AED 64.05,5,AED 0.00,0
+B084GMYGKN,"Nissin Cup Noodles Japanese Style Beef 66 gms",Nissin,"0.00%",AED 0.00,0,107,"0.00%",0.00,AED 35.42,7,AED 179.44,34,AED 40.48,8
+B084GMB674,"Kikkoman Less Salt Soy Sauce 1Litre",Kikkoman,"0.00%",AED 0.00,0,504,"0.00%",0.00,AED 0.00,0,"AED 1,077.45",33,AED 0.00,0
+B084GM5MG2,"Kikkoman Less Salt Soy Sauce, 250 ml",Kikkoman,"100.00%",AED 0.00,0,204,"0.00%",0.00,AED 0.00,0,AED 124.11,7,AED 0.00,0
+B084GM4SGP,"Kikkoman Soy Sauce, 18 L",Kikkoman,"0.00%",AED 0.00,0,1,"0.00%",0.00,AED 0.00,0,AED 0.00,0,AED 375.66,1
+B08252MDFL,"Trident Bubble Gum Artificially Flavored Sugar Free Gum with Xylitol, 14 Sticks علكة ترايدنت بنكهة صناعية خالية من السكر مع إكسيليتول",Trident,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,"AED 1,658.31",331,AED 5.01,1
+B0821WFK1Z,"Sun Feast Dark Fantasy Choco Fills 75g",UNKNOWN,"0.00%",AED 0.00,0,18,"0.00%",0.00,,,,,,
+B07Z7BSC7R,"Kupiec Rice Cakes with Dark Chocolate 90 gms",Kupiec,"0.00%",AED 0.00,0,112,"0.00%",0.00,,,,,,
+B07YK5LJ83,"Sacla’ Sun-Dried Tomatoes 280g, Tomatoes Dried in the Sun, Intense and Authentically Mediterranean Flavour",UNKNOWN,"0.00%",AED 0.00,0,60,"0.00%",0.00,"AED 11,582.53",367,"AED 17,200.38",532,AED 0.00,0
+B07XS6S3NX,"Trident Spearmint Artifically Flavor Sugar Free Gum, 14 Sticks علكة ترايدنت بالنعناع الصناعي بدون سكر",Trident,"0.00%",AED 0.00,0,720,"0.00%",0.00,AED 0.00,0,"AED 2,012.04",414,AED 380.00,95
+B07XS6QHHL,"Trident Watermelon Twist Artificially Flavored Sugar Free Gum with Xylitol, 14 Sticks علكة ترايدنت بطعم البطيخ الملفوف بنكهة صناعية خالية من السكر مع إكسيليتول",Trident,"0.00%",AED 0.00,0,216,"0.00%",0.00,AED 0.00,0,AED 814.40,160,AED 0.00,0
+B07XS6QDP9,"Trident Original Flavor Sugar Free Gum with Xylitol, 14 Sticks علكة ترايدنت بنكهة أصلية خالية من السكر مع إكسيليتول",Trident,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,"AED 1,953.92",344,AED 776.16,144
+B07XS6CS9Q,"Trident Tropical Twist Artificial Flavor Sugar Free Gum with Xylitol, 14 Sticks علكة ترايدنت تروبيكال تويست بنكهة اصطناعية خالية من السكر مع إكسيليتول",Trident,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,"AED 1,180.88",232,AED 0.00,0
+B07XGCGK5B,"Juan Valdez Freeze Dried Instant Coffee Cinnamon-Vanilla Flavored, 95g Jar, 100% Colombian Coffee",UNKNOWN,"0.00%",AED 0.00,0,36,"0.00%",0.00,,,,,,
+B07VYVB9M2,"Bioitalia Organic Chick Peas 400g",UNKNOWN,"0.00%",AED 0.00,0,12,"0.00%",0.00,AED 0.00,0,AED 17.40,2,AED 0.00,0
+B07V3RZ633,"President Mozzarella Cheese Slice, 200g - Pack of 1",UNKNOWN,"0.00%",AED 0.00,0,36,"0.00%",0.00,AED 0.00,0,AED 208.00,16,AED 0.00,0
+B07T4Y9ZNV,"Rubicon Kids Mango Apple Juice - 200ml, Pack of 4 | No Added Sugar | 100% Fruit Juice with Vitamin C | No Preservatives or Artificial Colours | Vegan & Vegetarian Friendly | Kid-Approved",Rubicon,"100.00%",AED 0.00,0,9,"0.00%",0.00,AED 242.16,21,AED 242.16,21,AED 0.00,0
+B07T2V1BBL,"Rubicon Kids Tropical Fruit Drink - 200ml, Pack of 4 | No Added Sugar | 100% Fruit Juice with Vitamin C | No Preservatives or Artificial Colours | Vegan & Vegetarian Friendly | Kid-Approved",Rubicon,"0.00%",AED 0.00,0,8,"0.00%",0.00,,,,,,
+B07Q3DKT3Y,"Blue Dragon Sweet Chilli Dipping Sauce, 300 Ml",UNKNOWN,"0.00%",AED 0.00,0,1,"0.00%",0.00,,,,,,
+B07PR96J9H,"Kimball Chilli Sauce, 340 G",Kimball,"0.00%",AED 0.00,0,150,"0.00%",0.00,AED 341.59,55,"AED 1,943.64",315,AED 0.00,0
+B07PN2TPXS,"KIMBALL Tomato Ketchup, 485 gm",KIMBALL,"0.00%",AED 0.00,0,22,"0.00%",0.00,AED 0.00,0,AED 86.98,11,AED 0.00,0
+B07PKDCCTJ,"Saclà Wild Garlic Pesto 190 g, green with wild and basil, with a light, aromatic flavor; basil and garlic with a rich taste",UNKNOWN,"0.00%",AED 0.00,0,258,"0.00%",0.00,"AED 3,657.62",199,"AED 3,769.52",205,AED 0.00,0
+B07PFYB4LW,"Tyrrells Lightly Sea Salted 40g",UNKNOWN,"0.00%",AED 0.00,0,1,"0.00%",0.00,,,,,,
+B07PDZTJT9,"Kimball Tomato Ketchup, 325 g",Kimball,"100.00%",AED 0.00,0,174,"0.00%",0.00,AED 0.00,0,AED 720.93,140,AED 20.48,4
+B07PDRTJBQ,"Sacla’ Marinated Artichokes 285g, Artichokes Marinated and Preserved in Oil, Tender Artichoke Hearts with a Rich Flavor",UNKNOWN,"0.00%",AED 0.00,0,6,"0.00%",0.00,,,,,,
+B07PCM7ZVP,"Sacla’ Tomato Pesto Promo 290g, Red Pesto with Sun-Dried Tomatoes, Basil and Oil, with an Intense Flavour",UNKNOWN,"0.00%",AED 0.00,0,112,"0.00%",0.00,"AED 3,741.92",182,"AED 4,194.24",204,AED 0.00,0
+B07PCM7ZPF,"Bioitalia Organic Green Olive Spread, 180g",UNKNOWN,"0.00%",AED 0.00,0,12,"0.00%",0.00,,,,,,
+B07PCLFY64,"Sacla Pasta Sauce with Italian Cheese 290 gm",Sacla,"0.00%",AED 0.00,0,1,"0.00%",0.00,,,,,,
+B07PBKYGCM,"Sacla’ Chilli Pesto with Pepper 190g, Spicy with Chilli and Peppers, Red Pesto with a Bold and Spiced Flavour",Sacla,"100.00%",AED 0.00,0,97,"0.00%",0.00,AED 0.00,0,AED 19.41,1,AED 0.00,0
+B07PBKNZNH,"Dona Maria Doã±A Maria Rice Jasponica Rice - 5 Kg White","Doña Maria","0.00%",AED 0.00,0,4,"0.00%",0.00,,,,,,
+B07P9FJ8JZ,"Sacla Olive & Tomato - 190 gm",Sacla,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 83.04,4,AED 83.04,4,AED 0.00,0
+B07P8B2TLZ,"Sacla Napoletana Sauce 420 Gm",UNKNOWN,"0.00%",AED 0.00,0,6,"0.00%",0.00,AED 42.10,2,AED 209.06,10,AED 0.00,0
+B07P83KWYK,"Kimball Chilli Garlic Sauce, 325 g",Kimball,"100.00%",AED 0.00,0,136,"0.00%",0.00,AED 0.00,0,AED 290.64,42,AED 0.00,0
+B07P75SX12,"Sacla Sun Dried Tomato & Garlic - 190 gm",UNKNOWN,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 249.84,12,AED 0.00,0
+B07P75NG45,"Nissin Cup Noodles Tom Yum 70 gms",Nissin,"0.00%",AED 0.00,0,156,"0.00%",0.00,AED 0.00,0,"AED 2,087.28",446,AED 283.77,64
+B07P6YLBLV,"Tyrrells Sea Salt & Black Pepper - 40 gms",UNKNOWN,"0.00%",AED 0.00,0,1,"0.00%",0.00,,,,,,
+B07P67QF92,"Sacla Red Pesto Free From - 190 Gm",UNKNOWN,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 625.52,28,AED 625.52,28,AED 0.00,0
+B07P67QF8L,"Sacla’ Arrabbiata Tomato & Chilli Pasta Sauce 190g, Tomato and Chilli Sauce, Spicy Sauce with a Bold, Intense Flavour",UNKNOWN,"0.00%",AED 0.00,0,6,"0.00%",0.00,AED 0.00,0,AED 621.72,33,AED 0.00,0
+B07P67Q994,"Sacla Squeeze a Little Basil Pesto Sauce - 270 gm",UNKNOWN,"0.00%",AED 0.00,0,12,"0.00%",0.00,,,,,,
+B07P67MVTN,"Nissin Cup Noodles Seafood Flavour, 69gm",UNKNOWN,"0.00%",AED 0.00,0,348,"0.00%",0.00,AED 0.00,0,AED 966.96,204,AED 36.68,8
+B07NF854DF,"Askeys Treat Maple Syrup Dessert Sauce, 325 g",UNKNOWN,"0.00%",AED 0.00,0,5,"0.00%",0.00,,,,,,
+B07NF848C1,"Clovis Dijon Mustard 200 gms",Clovis,"0.00%",AED 0.00,0,23,"0.00%",0.00,AED 16.48,1,"AED 1,360.56",75,AED 0.00,0
+B07NF7SPJT,"Kikkoman Soy Sauce 250 ml",Kikkoman,"0.00%",AED 0.00,0,252,"0.00%",0.00,AED 0.00,0,AED 41.61,3,AED 0.00,0
+B07NF7N5L7,"Riso Scotti Rice Carnaroli - 500 gm","Riso Scotti","100.00%",AED 0.00,0,2,"0.00%",0.00,AED 21.15,1,AED 114.23,5,AED 0.00,0
+B07NF7F1JF,"Riso Scotti Rice Arborio Rice - 500 gm (White)",UNKNOWN,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 389.11,23,AED 0.00,0
+B07NF68TQV,"Kikkoman Soy Sauce, 1 Ltr",Kikkoman,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,"AED 5,836.63",178,AED 0.00,0
+B07NCLHD9Y,"Aashirvaad Whole Wheat Flour Shudh Chakki Atta 10kg",AASHIRVAAD,"0.00%",AED 0.00,0,166,"0.00%",0.00,AED 0.00,0,"AED 8,624.01",140,AED 0.00,0
+B07N93ZC7J,"Tyrrells Sweet Chili & Red Pepper Crisps, 40g",Tyrrells,"0.00%",AED 0.00,0,73,"0.00%",0.00,,,,,,
+B07L4FJVR6,"Herr's Baked Cheese Curls 198.5g",HERRS,"0.00%",AED 0.00,0,24,"0.00%",0.00,,,,,,
+B07JH1KMB7,"Trident Cinnamon Artificially Flavored Sugar Free Gum with Xylitol, 14 Sticks علكة ترايدنت بنكهة القرفة الخالية من السكر والمضاف إليها نكهة صناعية مع إكسيليتول",Trident,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,"AED 1,501.90",317,AED 8.00,2
+B07JBWVN46,"Koh-Kae Tom Yum Peanuts 180 g",Koh-Kae,"0.00%",AED 0.00,0,24,"0.00%",0.00,,,,,,
+B07JBBZ1YV,"President Emmental Grated Bag Piece",UNKNOWN,"0.00%",AED 0.00,0,48,"0.00%",0.00,,,,,,
+B07J3Y1ZTZ,"Dilmah Moroccan Mint Green Tea, 20 Tea bags - 40g",Dilmah,"0.00%",AED 0.00,0,43,"0.00%",0.00,,,,,,
+B07HNSPY84,"Dilmah Tag Tea bags 100/1.5G/12 Pure Green",Dilmah,"100.00%",AED 0.00,0,0,"0.00%",0.00,AED 702.80,28,"AED 1,136.40",45,AED 0.00,0
+B07HNR2LD1,"Dilmah Tag 20 Tea bags,40g,Earl Grey",UNKNOWN,"0.00%",AED 0.00,0,67,"0.00%",0.00,,,,,,
+B07GT9VWQM,"Sacla’ Classic Alfredo Pasta Sauce 410g, White Sauce – Authentic Creamy Pasta Sauce with a Rich, Traditional Taste",UNKNOWN,"0.00%",AED 0.00,0,1,"0.00%",0.00,AED 278.48,8,AED 278.48,8,AED 0.00,0
+B07GDKV9Q2,"Riso Scotti Rice Arborio - 500 gm (17010)",UNKNOWN,"0.00%",AED 0.00,0,120,"0.00%",0.00,,,,,,
+B07G9LZ76S,"Rubicon Kids Pineapple & Coconut Juice - 200ml, Pack of 4 | No Added Sugar | 100% Fruit Juice with Vitamin C | No Preservatives or Artificial Colours | Vegan & Vegetarian Friendly | Kid-Approved",UNKNOWN,"0.00%",AED 0.00,0,2,"0.00%",0.00,AED 120.20,10,AED 156.26,13,AED 0.00,0
+B07G8RKG2D,"Aashirvaad Whole Wheat Flour Shudh Chakki Atta 2.2 kg",AASHIRVAAD,"0.00%",AED 0.00,0,590,"0.00%",0.00,AED 0.00,0,AED 393.93,27,AED 14.59,1
+B07G8RDB4Q,"Aashirvaad Whole Wheat Flour, Made from Indian Wheat, Aashirvaad Whole Wheat Flour, Made from Indian Wheat, 1.1kg",AASHIRVAAD,"0.00%",AED 0.00,0,381,"0.00%",0.00,AED 0.00,0,"AED 1,443.24",228,AED 0.00,0
+B07FYM8FB2,"DILMAH GREEN TEA LEMONGRASS 20/2g/6",Dilmah,"0.00%",AED 0.00,0,8,"0.00%",0.00,AED 0.00,0,AED 119.16,12,AED 0.00,0
+B07FXTPM6C,"Rubicon Sparkling Spring Water - 500 ml | Strawberry Kiwi | Made with Real Fruit Juice |With Added Vitamins & Green Tea Extract | No Added Sugar | Under 15 Calories | Vegan & Vegetarian Friendly",Rubicon,"0.00%",AED 0.00,0,4,"0.00%",0.00,AED 0.00,0,AED 33.00,3,AED 0.00,0
+B07FQL7C3P,"Sunfeast DARK FANTASY CHOCO MELTZ-150GM",Sunfeast,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 240.24,28,AED 772.20,90,AED 0.00,0
+B07FP11RB9,"Sunfeast DARK FANTASY COFFEE FILLS 150GM","[DO NOT EDIT THIS CODE!!] 仮コード JP HL (変更処理はしないでください！。変更する場合はHL ROIに連絡ください)","100.00%",AED 0.00,0,2,"50.00%",0.00,AED 58.80,6,AED 380.24,38,AED 0.00,0
+B07FNWNW64,"Sunfeast DARK FANTASY CHOCO MELTZ 75GM",Sunfeast,"0.00%",AED 0.00,0,69,"0.00%",0.00,AED 0.00,0,AED 16.86,3,AED 0.00,0
+B07FMCVSB9,"Tyrrells Sweett Potato Carrot, 100 g",UNKNOWN,"0.00%",AED 0.00,0,1,"0.00%",0.00,,,,,,
+B07F6KFH86,"Granarolo Ricotta Cheese 250 gms",UNKNOWN,"0.00%",AED 0.00,0,30,"0.00%",0.00,,,,,,
+B07DPT97RK,"Rubicon No Added Sugar Passion Fruit Juice 1L | 100% Fruit Juice with Vitamin C | No Preservatives or Artificial Colours | Vegan Friendly | Perfect for Mocktails & Cocktails | Made in Canada",Rubicon,"0.00%",AED 0.00,0,216,"0.00%",0.00,AED 14.75,1,"AED 9,056.51",614,AED 14.75,1
+B07DPT426H,"Rubicon No Added Sugar Pomegranate Juice 1L | 100% Fruit Juice with Vitamin C | No Preservatives or Artificial Colours | Vegan Friendly | Perfect for Mocktails,Cocktails & Smoothies | Made in Canada",Rubicon,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 180.00,15,"AED 1,188.00",99,AED 0.00,0
+B07CJ86RN2,"Merci Chef! Goat Cheese Mini-log Plain 110 gms",UNKNOWN,"0.00%",AED 0.00,0,1,"0.00%",0.00,,,,,,
+B079Z36PRK,"Sugar Free Green Stevia, 300 Pellets |100% Plant-based Natural Sweetener | 100% Natural Stevia Leaves | 30g","Sugar Free","0.00%",AED 0.00,0,,"0.00%",0.00,AED 247.80,12,"AED 1,404.20",68,AED 0.00,0
+B079LYDR2T,"Sacla Alfredo Truffle White Pasta Sauce, 410 gms",UNKNOWN,"0.00%",AED 0.00,0,12,"0.00%",0.00,,,,,,
+B077T2QJJ8,"Zanetti Parmigiano Reggiano Flakes 100 gms",UNKNOWN,"0.00%",AED 0.00,0,72,"0.00%",0.00,,,,,,
+B077PNCVB8,"S&B Instant Soy Bean Soup White Miso - 30 gm","S & B","0.00%",AED 0.00,0,21,"0.00%",0.00,,,,,,
+B077JV25XK,"Sugar Free Gold, 300 Pellets + 60 Pellets Free | Sweet like Sugar with Low Calories | 36 g","Sugar Free","0.00%",AED 0.00,0,,"0.00%",0.00,AED 14.81,1,AED 207.34,14,AED 0.00,0
+B076KQMRQ2,"Jordans Juicy red berry Frusli Bar 6 x 30 g",UNKNOWN,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 0.00,0,AED 13.47,1
+B075GN3XFX,"Nissin U.F.O Rasa Kari Pedas Spicy Curry, 88 gm",Nissin,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 83.20,13,AED 0.00,0
+B074X4WFCR,"テルヴィス Bioitalia Organic Apple Smoothie 120 g",Bioitalia,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 113.10,13,AED 0.00,0
+B074SNMZCC,"Ryvita Rye Cakes Multigrain, 120 G",Ryvita,"0.00%",AED 0.00,0,1,"0.00%",0.00,,,,,,
+B073XQTW59,"S&B Japanese Curry Sauce Mix (Mild) - 220 gm (621)",UNKNOWN,"0.00%",AED 0.00,0,5,"0.00%",0.00,,,,,,
+B073R11YRQ,"Rubicon No Added Sugar Lychee Juice 1L | 100% Fruit Juice with Vitamin C | No Preservatives or Artificial Colours | Vegan & Vegetarian Friendly | Perfect for Mocktails & Cocktails | Made in Canada",Rubicon,"0.00%",AED 0.00,0,12,"0.00%",0.00,AED 450.60,30,"AED 1,066.42",71,AED 0.00,0
+B0735JJXSL,"Sugar Free Green Stevia, 100 Pellets | India’s No.1 Sweetner|100% Plant-based Natural Sweetener | 100% Natural Stevia leaves| Sweet like Sugar but with zero calories","Sugar Free","0.00%",AED 0.00,0,96,"0.00%",0.00,AED 0.00,0,AED 483.30,54,AED 0.00,0
+B072J1DBM2,"Dilmah Pure Ceylon Green Tea, 40 g",Dilmah,"0.00%",AED 0.00,0,18,"0.00%",0.00,AED 0.00,0,AED 26.52,3,AED 0.00,0
+B0711QNVLF,"Jordans Crunchy Granola Raisin and Almond 750g",UNKNOWN,"100.00%",AED 0.00,0,0,"0.00%",0.00,,,,,,
+B06WLR2R28,"Ponti Balsamic Vinegar of Modena, 250 ml",UNKNOWN,"0.00%",AED 0.00,0,12,"0.00%",0.00,AED 0.00,0,AED 50.40,10,AED 0.00,0
+B01N3CUKGE,"Aashirvaad Whole Wheat Flour Atta with Multi Grains 2kg",AASHIRVAAD,"0.00%",AED 0.00,0,980,"0.00%",0.00,AED 0.00,0,AED 230.10,13,AED 0.00,0
+B01N2R597H,"S&B Shichimi Togarashi Seven Spice Assorted Chili Powder 15g","S&B","0.00%",AED 0.00,0,,"0.00%",0.00,AED 172.80,16,AED 172.80,16,AED 0.00,0
+B01N2B7B9R,"ATTA WITH MULTIGRAIN - 5.5KG",AASHIRVAAD,"0.00%",AED 0.00,0,656,"0.00%",0.00,AED 0.00,0,"AED 2,208.08",56,AED 614.31,17
+B01MUHQEMU,"Billington'S Golden Caster Cane Sugar, 500 g","Billington'S","0.00%",AED 0.00,0,10,"0.00%",0.00,AED 0.00,0,AED 341.25,21,AED 0.00,0
+B01K8T11DC,"Tyrrells Lightly Sea Salted Crisps, 150g",Tyrrells,"0.00%",AED 0.00,0,52,"0.00%",0.00,,,,,,
+B01JI7PZ2I,"Blue Dragon - 3 Step Thai Green Curry - 253g",UNKNOWN,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 46.76,1,AED 0.00,0
+B01IOOJ3CY,"Rubicon Sparkling Guava Drink - 330ml | Tropical Fizzy Guava Drink | Made with Real Fruit Juice | Reduced Sugar | Vegan & Vegetarian Friendly | Handpicked Guavas | Made in UK",UNKNOWN,"0.00%",AED 0.00,0,120,"0.00%",0.00,AED 0.00,0,AED 77.60,16,AED 0.00,0
+B01H5SXU2O,"Bioitalia Organic Black Beans 400g",UNKNOWN,"0.00%",AED 0.00,0,36,"0.00%",0.00,,,,,,
+B01GRH90K0,"Sunfeast Dark Fantasy BOURBON 150GM",ITC_ARIPL,"0.00%",AED 0.00,0,23,"0.00%",0.00,,,,,,
+B01GRH8VLY,"AASHIRVAAD SVASTI GHEE - 1 LTR",AASHIRVAAD,"0.00%",AED 0.00,0,49,"0.00%",0.00,AED 0.00,0,"AED 15,230.62",253,AED 0.00,0
+B01GRH8VJG,"Aashirvaad Svasti Pure Cow Ghee 500ml",AASHIRVAAD,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 615.20,16,AED 0.00,0
+B01GRH8VIW,"Aashirvaad Svasti Pure Cow Ghee, Desi Ghee with Rich Aroma, PET Pack 200ml",AASHIRVAAD,"0.00%",AED 0.00,0,728,"0.00%",0.00,AED 654.46,43,AED 867.54,57,AED 0.00,0
+B01FJKA7VW,"Juan Valdez Cumbre Ground Coffee, Dark Roast 250g - Premium Colombian Coffee",UNKNOWN,"0.00%",AED 0.00,0,29,"0.00%",0.00,AED 0.00,0,AED 39.64,1,AED 0.00,0
+B01D4ORAY2,"Glendee Coconut Chips Original Flavour, 40 gms",UNKNOWN,"0.00%",AED 0.00,0,1,"0.00%",0.00,,,,,,
+B01AWH376O,"Billington'S Light Brown Sugar - 500 gm",UNKNOWN,"0.00%",AED 0.00,0,40,"0.00%",0.00,,,,,,
+B016OVGU5M,"Highland Spring Still Spring Water - 1.5 Litres (Pack of 6)",UNKNOWN,"0.00%",AED 0.00,0,168,"0.00%",0.00,AED 0.00,0,AED 184.52,4,AED 0.00,0
+B016IPUB7M,"Sacla’ Whole Cherry Tomato & Basil Pasta Sauce 350 g, Whole Cherry Tomato and Basil Sauce, Rich-Tasting Tomato Sauce",Sacla,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 864.28,41,AED 864.28,41,AED 0.00,0
+B016IPL3P6,"Highland Spring Water Still PET 1.5 Ltr x 12",UNKNOWN,"0.00%",AED 0.00,0,6,"0.00%",0.00,,,,,,
+B015ZKXZ4M,"Sugar Free Natura, 50 Sachet | Low Calorie Sugar Substitute | 100% Safe | 37.5g","Sugar Free","0.00%",AED 0.00,0,,"0.00%",0.00,AED 66.50,7,AED 275.50,29,AED 0.00,0
+B015ZKXMBS,"Sugar Free Gold, 50 Sachets | Sweet like Sugar with Low Calories | 37.5g","Sugar Free","0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 336.02,53,AED 0.00,0
+B015J4V59Q,"Billington's Dark Brown Sugar - 500 gm",UNKNOWN,"0.00%",AED 0.00,0,10,"0.00%",0.00,,,,,,
+B015J4UYEI,"Askeys Treat Maple Syrup 325 gm",Askeys,"100.00%",AED 0.00,0,126,"0.00%",0.00,,,,,,
+B0157VA4XY,"Blue Dragon Sweet & Sour Stir Fry Sauce 120 gms","Blue Dragon","0.00%",AED 0.00,0,,"0.00%",0.00,AED 953.92,88,AED 953.92,88,AED 43.36,4
+B014UU83RM,"Blue Dragon 3 Steps Thai Red Curry - 253 gm",UNKNOWN,"0.00%",AED 0.00,0,1,"0.00%",0.00,,,,,,
+B014UU7XCI,"Blue Dragon thai green curry paste pot, 50 g",UNKNOWN,"0.00%",AED 0.00,0,6,"0.00%",0.00,,,,,,
+B014KOQ122,"Jordans Muesli - Natural 1kg","Jordan River","0.00%",AED 0.00,0,83,"0.00%",0.00,AED 0.00,0,AED 277.92,8,AED 0.00,0
+B014G3JWG4,"Raw Muscovado - Dark Sugar - 500G (Pack Of 1)",UNKNOWN,"0.00%",AED 0.00,0,48,"0.00%",0.00,AED 0.00,0,AED 106.68,6,AED 0.00,0
+B014DEG55M,"Ryvita Pumpkin Oat - 200 gm",UNKNOWN,"0.00%",AED 0.00,0,8,"0.00%",0.00,,,,,,
+B0146LY9F0,"Olympus Authentic Greek Yogurt, 150g",UNKNOWN,"0.00%",AED 0.00,0,6,"0.00%",0.00,,,,,,
+B0140Q9PYG,"Sunfeast Classic Masala Yippee Noodles 280 g",UNKNOWN,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 399.28,56,AED 413.54,58,AED 0.00,0
+B013E5BR0Y,"Highland Spring Sparkling Natural Mineral Water, 1 Ltr","Highland Spring","0.00%",AED 0.00,0,1,"0.00%",0.00,,,,,,
+B0133KFB8O,"Patak's Chilli Pickle 283 gms","Patak'S","0.00%",AED 0.00,0,37,"0.00%",0.00,,,,,,
+B00XJET88Y,"Sunfeast YiPPee! Classic Masala, Instant Noodles (Single Pack), 70g",YIPPEE,"0.00%",AED 0.00,0,1,"0.00%",0.00,,,,,,
+B00VRRRT2W,"Sugar Free Gold, 100 Pellets + 10 Pellets Free | Sweet like Sugar with Low Calories|11 g","Sugar Free","0.00%",AED 0.00,0,12,"0.00%",0.00,AED 82.04,14,AED 755.94,129,AED 0.00,0
+B00UAO2NVK,"Blue Dragon Sushi Nori Roasted Seaweed Sheets 5's 11g",UNKNOWN,"0.00%",AED 0.00,0,"1,779","0.00%",0.00,,,,,,
+B00U9VO4XY,"Kikkoman Soy Sauce 150ml",Kikkoman,"100.00%",AED 0.00,0,144,"0.00%",0.00,AED 0.00,0,AED 126.83,11,AED 0.00,0
+B00TXBLS6M,"Rubicon Sparkling Passion Drink - 330ml | Tropical Fizzy Passion Fruit Drink | Made with Real Fruit Juice | Reduced Sugar | Vegan & Vegetarian Friendly | Handpicked Passion Fruit | Made in UK",UNKNOWN,"0.00%",AED 0.00,0,143,"0.00%",0.00,AED 0.00,0,"AED 1,185.70",167,AED 7.10,1
+B00TX94ZXM,"Sunfeast, Yippee Noodles Magic Masala, 280 grams, Pack of 4",UNKNOWN,"0.00%",AED 0.00,0,24,"0.00%",0.00,,,,,,
+B00R2UOFWU,"Dilmah White Tea Ceylon Silver Tips, 20g",Dilmah,"0.00%",AED 0.00,0,14,"0.00%",0.00,,,,,,
+B00Q6I3YVW,"Ponti Balsamic Vinegar Of Modena, 500 ml",Ponti,"0.00%",AED 0.00,0,21,"0.00%",0.00,AED 139.44,4,AED 522.79,15,AED 0.00,0
+B00NTSX9LW,"Dabur Pure Honey 250g | For Pure & Natural Goodness | Boosts Immunity | Increases Daily Energy | Promotes Healthy Digestion | Healthy Sugar Alternative | Made in Germany",Dabur,"0.00%",AED 0.00,0,26,"0.00%",0.00,,,,,,
+B00NRML2XM,"Dilmah Tag Tea bags 100/2.0G/12 English Breakfast",Dilmah,"0.00%",AED 0.00,0,36,"0.00%",0.00,,,,,,
+B00NRML2UK,"Dilmah Tag Tea bags 100/2.0G/12 Earl Grey",Dilmah,"100.00%",AED 0.00,0,12,"0.00%",0.00,AED 523.88,14,"AED 2,146.10",55,AED 0.00,0
+B00NQ2O0D2,"Billington's Demerara Sugar - 500 gm",UNKNOWN,"100.00%",AED 0.00,0,0,"0.00%",0.00,AED 0.00,0,AED 183.60,10,AED 0.00,0
+B00MWV0Z14,"Patak'S Rogan Josh Sauce, 450 gm","Patak'S","0.00%",AED 0.00,0,6,"0.00%",0.00,AED 13.53,1,AED 128.17,9,AED 189.42,14
+B00MWU8YR2,"Patak'S Mixed Pickle, 283 G","Patak'S","0.00%",AED 0.00,0,,"0.00%",0.00,"AED 1,614.75",75,"AED 1,614.75",75,AED 0.00,0
+B00MULM38O,"Ryvita Fruit Crunch 200 Gms",UNKNOWN,"100.00%",AED 0.00,0,0,"0.00%",0.00,AED 14.64,1,AED 46.86,3,AED 0.00,0
+B00MULBJ5M,"Ryvita Thins Sweet Chili - 125 gm",Ryvita,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 131.05,5,AED 0.00,0
+B00MHO7YX8,"Sunfeast Noodles- Yipee Magic Masala 60gm",UNKNOWN,"100.00%",AED 0.00,0,164,"0.00%",0.00,AED 0.00,0,AED 150.48,88,AED 0.00,0
+B00M8DLLXW,"Aashirvaad Whole Wheat Flour Shudh Chakki Atta 5kg, 5000 grams, 1",AASHIRVAAD,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,"AED 30,423.39",946,AED 64.32,2
+B00M80B59U,"Kikkoman Thick Teriyaki Sauce 250gm",Kikkoman,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,"AED 1,973.52",91,AED 0.00,0
+B00LJVEE4M,"Sunfeast Dark Fantasy DARK FANTASY CHOCO FILLS LUX 150GM",Sunfeast,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 185.63,19,"AED 5,180.10",493,AED 19.54,2
+B00L7DF23O,"Kupiec Rice Cakes With Sunflower Slim, 84 g",Kupiec,"0.00%",AED 0.00,0,12,"0.00%",0.00,,,,,,
+B00L7DC3ZY,"Kupiec Rice Cakes Multigrain Slim, 90 G",Kupiec,"100.00%",AED 0.00,0,1,"0.00%",0.00,AED 197.12,16,AED 246.40,20,AED 0.00,0
+B00L3JHTC4,"Sacla Wild Rocket Pesto - 190 gm",UNKNOWN,"0.00%",AED 0.00,0,198,"0.00%",0.00,AED 0.00,0,AED 173.82,6,AED 0.00,0
+B00KIPMECE,"Sugar Free Gold, 500 Pellets| India’s No.1 Sweetner| Sweet like Sugar with Low Calories| Scientifically Proven & Tested","Sugar Free","0.00%",AED 0.00,0,288,"0.00%",0.00,AED 0.00,0,"AED 7,149.18",371,AED 19.27,1
+B00IWLJMHQ,"Sugar Free Natura, 300 Pellets | Low Calorie Sugar Substitute | 100% Safe | 25.5g","Sugar Free","0.00%",AED 0.00,0,,"0.00%",0.00,AED 214.80,12,"AED 1,843.70",103,AED 0.00,0
+B00IWLJJ6U,"Sugar Free Natura, 200 Pellets | Low Calorie Sugar Substitute | 100% Safe | 17g","Sugar Free","100.00%",AED 0.00,0,3,"0.00%",0.00,AED 0.00,0,AED 67.15,5,AED 0.00,0
+B00IWLJF9Q,"Sugar Free Natura Diet Sugar, 220g, Jar | Low Calorie Sugar Substitute | 100% Safe","Sugar Free","0.00%",AED 0.00,0,3,"0.00%",0.00,AED 0.00,0,AED 933.97,59,AED 0.00,0
+B00IWLJB4U,"Sugar Free Natura, 100g, Jar | Low Calorie Sugar Substitute | 100% Safe","Sugar Free","0.00%",AED 0.00,0,,"0.00%",0.00,"AED 1,084.65",105,"AED 1,094.98",106,AED 0.00,0
+B00I4SA4EM,"Glucon-D Tangy Orange Glucose Powder 400g Jar| Tasty & Tangy Orange Flavoured Glucose Drink| Provides Instant Energy| Vitamin C Supports Immunity",Glucon-D,"100.00%",AED 0.00,0,48,"0.00%",0.00,AED 0.00,0,AED 0.00,0,AED 8.61,1
+B00I4S9X4E,"Glucon-D Lime Glucose Powder | For Tasty & Healthy Orange Flavoured Glucose Drink| Provides Instant Energy| Vitamin C Supports Immunity| Contains Calcium for Bone Health|(400g, Jar)",Glucon-D,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 227.28,24,AED 0.00,0
+B00HHQWEP4,"Juan Valdez Freeze Dried Instant Colombian Coffee, 50g Jar, Advanced Freeze-Drying Technique to Preserve Flavor and Aroma, 100% Colombian Coffee.",UNKNOWN,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 38.65,1,AED 773.00,20,AED 0.00,0
+B00HHQWBBG,"Premium Selection Coffee Kit x5, 350 g (Ground)",UNKNOWN,"0.00%",AED 0.00,0,10,"0.00%",0.00,,,,,,
+B00HHQWB98,"Juan Valdez Freeze Dried Instant Colombian Coffee, 95g Jar, Advanced Freeze-Drying Technique to Preserve Flavor and Aroma, 100% Colombian Coffee.",UNKNOWN,"0.00%",AED 0.00,0,120,"0.00%",0.00,AED 0.00,0,"AED 4,894.40",190,AED 0.00,0
+B00HHQWB84,"Juan Valdez Freeze Dried Instant Coffee Chocolate Flavored, 95g Jar, 100% Colombian Coffee",UNKNOWN,"0.00%",AED 0.00,0,12,"0.00%",0.00,,,,,,
+B00H73J09K,"Ryvita Thins Cheddar & Black Pepper, 12g",Ryvita,"0.00%",AED 0.00,0,18,"0.00%",0.00,,,,,,
+B00EXQ2FBE,"Rude Health Milk Almond Drink Organic - 1 L","Rude Health","0.00%",AED 0.00,0,71,"0.00%",0.00,,,,,,
+B00EXD8YHQ,"Herr's Buffalo Blue Cheese 198G","Herr's","0.00%",AED 0.00,0,12,"0.00%",0.00,,,,,,
+B00ETRT542,"Highland Spring Still Water, Glass Bottle 750 Ml","Highland Spring","0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 113.36,1,AED 0.00,0
+B00DZIDF5Q,"Alicafe Cappuccino With Ginseng Instant Coffee Box 20g (10 Sticks)",Alicafe,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 107.56,4,AED 0.00,0
+B00DYQ0ADO,"Patak'S Mild Curry Spice Paste, 283 gm","Patak'S","0.00%",AED 0.00,0,,"0.00%",0.00,AED 438.90,21,AED 438.90,21,AED 0.00,0
+B00DU5TT68,"Alicafe French Roast Salted Caramel Latte Instant Coffee Box 20G (10 Sticks)",Alicafe,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 916.30,34,AED 0.00,0
+B00D6BMXDM,"Alitea Classic Instant Karak Tea Box 20G (13 Sticks)",Alitea,"0.00%",AED 0.00,0,160,"0.00%",0.00,AED 0.00,0,"AED 5,724.06",239,AED 0.00,0
+B00CDRP9C2,"President Mozzarella Cheese 200g",UNKNOWN,"0.00%",AED 0.00,0,100,"0.00%",0.00,,,,,,
+B00BY16WR4,"Juan Valdez Volcan Ground Coffee, Espresso Roast 250g - Premium Colombian Coffee",UNKNOWN,"100.00%",AED 0.00,0,40,"0.00%",0.00,AED 0.00,0,AED 515.32,13,AED 0.00,0
+B00BHFHBP4,"Patak's Madras Paste 283 gms","Patak'S","0.00%",AED 0.00,0,,"0.00%",0.00,AED 18.80,1,AED 18.80,1,AED 0.00,0
+B00BHFBA1K,"Ryvita Multigrain Crispbread Rye Breads Packet",UNKNOWN,"0.00%",AED 0.00,0,14,"0.00%",0.00,AED 0.00,0,AED 104.80,5,AED 0.00,0
+B00BBXTISA,"Sunfeast Dark Fantasy COFFEE FILLS 75GM","[DO NOT EDIT THIS CODE!!] 仮コード JP HL (変更処理はしないでください！。変更する場合はHL ROIに連絡ください)","0.00%",AED 0.00,0,36,"0.00%",0.00,AED 0.00,0,AED 216.48,48,AED 0.00,0
+B00B5W0L8S,"Blue Dragon Spring Roll Wrappers 134 gms",UNKNOWN,"0.00%",AED 0.00,0,157,"0.00%",0.00,"AED 2,489.22",216,"AED 2,939.33",255,AED 22.90,2
+B00AZM21FA,"Blue Dragon Oriental Chicken Noodle Wok 65 gms",UNKNOWN,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 23.78,1,AED 42.73,2,AED 0.00,0
+B00AYARWO8,"Patak's Hot Pickle, Lime, 10 Ounce","Patak'S","0.00%",AED 0.00,0,,"0.00%",0.00,AED 414.62,22,AED 414.62,22,AED 0.00,0
+B00AQJ6X88,"Patak'S Butter Chicken Sauce, 450 G","Patak'S","100.00%",AED 0.00,0,130,"0.00%",0.00,AED 0.00,0,AED 180.22,12,AED 0.00,0
+B00A799SQQ,"Sacla Organic Red Pesto 190 gms",Sacla,"100.00%",AED 0.00,0,0,"0.00%",0.00,AED 0.00,0,AED 132.54,6,AED 0.00,0
+B009VB1AIU,"Patak'S Jalfrezi Sauce, 450 G","Patak'S","100.00%",AED 0.00,0,3,"0.00%",0.00,AED 0.00,0,AED 27.28,2,AED 161.20,13
+B0099IJBDQ,"S&B, Golden Curry Japanese Mix, Medium Hot, 3.2 Oz","S&B","0.00%",AED 0.00,0,24,"0.00%",0.00,,,,,,
+B0098W1A2S,"Patak'S Korma Sauce, 450 G","Patak'S","0.00%",AED 0.00,0,,"0.00%",0.00,AED 68.55,5,AED 317.26,22,AED 82.26,6
+B0093K944G,"Svalya Cottage Cheese with Cranberries, 150g",UNKNOWN,"0.00%",AED 0.00,0,36,"0.00%",0.00,,,,,,
+B008KW3O1M,"Ponti Balsamic Vinegar of Modena (250ml)",UNKNOWN,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 54.96,4,AED 54.96,4,AED 0.00,0
+B008D3CT0U,"Blue Dragon Sushi Ginger Paste, 145 g",UNKNOWN,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 596.00,16,AED 596.00,16,AED 0.00,0
+B0087P7WCO,"Dabur Pure Honey 500g | Pure & Natural Goodness | Boosts Natural Immunity | Increases Daily Energy | Promotes Healthy Digestion | Made in Germany",Dabur,"0.00%",AED 0.00,0,81,"0.00%",0.00,,,,,,
+B0086O2W26,"Blue Dragon Sesame Oil 150ml","Blue Dragon","100.00%",AED 0.00,0,154,"50.00%",0.00,AED 0.00,0,AED 417.84,24,AED 17.41,1
+B0083JCCTM,"Svalia Cmetaha 30% Fat Sour Cream, 380 g",Svalia,"0.00%",AED 0.00,0,48,"0.00%",0.00,,,,,,
+B007UMTIQI,"Delba Organic 3 Grain Bread - 500 Gm",Delba,"0.00%",AED 0.00,0,2,"0.00%",0.00,,,,,,
+B006JP6FQI,"Sacla’ Whole Cherry Tomato & Parmigiano Reggiano Pasta Sauce 350 g, Whole Cherry Tomato Sauce with DOP Cheese, Rich and Creamy Sauce","Sacla'","0.00%",AED 0.00,0,,"0.00%",0.00,AED 902.44,44,"AED 1,771.46",86,AED 0.00,0
+B006JP6ENM,"Sacla Classic Tomato & Chilli 350 gms",Sacla,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 64.11,3,AED 492.94,22,AED 0.00,0
+B006JP60EK,"Sacla Tomato & Mascarpone - 190 Gm",UNKNOWN,"0.00%",AED 0.00,0,44,"0.00%",0.00,AED 0.00,0,AED 88.68,4,AED 0.00,0
+B006BEH0PC,"Riso Scotti Rice Rissoto With Dried Porcini MUShrooms - 210 Gm","Riso Scotti","0.00%",AED 0.00,0,,"0.00%",0.00,AED 809.97,49,AED 809.97,49,AED 0.00,0
+B0065HDKMW,"Highland Spring Sparkling Glass 330 ml","Highland Spring","0.00%",AED 0.00,0,,"0.00%",0.00,"AED 6,908.67",62,"AED 7,205.71",109,AED 0.00,0
+B0062Y992I,"Blue Dragon Spring Roll Wrappers, 15-17 Sheets Per Pack, 4.7 Ounce (Pack of 1), Four Simple Ingredients, Gluten Free, Vegan Friendly, No Preservatives","Blue Dragon","0.00%",AED 0.00,0,93,"0.00%",0.00,AED 0.00,0,AED 28.24,2,AED 28.24,2
+B005UB0MHK,"Delba Rye Bread 500 gms",Delba,"0.00%",AED 0.00,0,2,"0.00%",0.00,,,,,,
+B005R4QLCA,"Koh-Kae Wasabi Coated Green Peas, 180 gm",Koh-Kae,"0.00%",AED 0.00,0,24,"0.00%",0.00,,,,,,
+B005PTQNE8,"Fallini Grated Parmesan 80 gms",UNKNOWN,"0.00%",AED 0.00,0,24,"0.00%",0.00,,,,,,
+B005LLZK1C,"Jordan's Fruit & Nut Muesli 620 gm",UNKNOWN,"0.00%",AED 0.00,0,27,"0.00%",0.00,AED 27.92,1,AED 27.92,1,AED 0.00,0
+B005FBKVZ8,"Dilmah Ceylon Gold Tea Bags, 200g (Packaging may vary)",Dilmah,"100.00%",AED 0.00,0,24,"25.00%",0.00,AED 423.78,21,AED 748.90,37,AED 0.00,0
+B005DDSOBQ,"Tyrrells Sweet Chili & Red Pepper Crisps, 150 g",Tyrrells,"0.00%",AED 0.00,0,1,"0.00%",0.00,,,,,,
+B005AQ9QH2,"Jordans Natural Muesli, 1 Kg",UNKNOWN,"0.00%",AED 0.00,0,20,"0.00%",0.00,,,,,,
+B00519B0XQ,"Kikkoman Gluten Free Soy Sauce 250ML",UNKNOWN,"0.00%",AED 0.00,0,730,"0.00%",0.00,,,,,,
+B004KW7ACU,"Fisherman's Friend Blackcurrant Lozenges 25 g","Fisherman's Friend","100.00%",AED 0.00,0,0,"0.00%",0.00,AED 0.00,0,AED 479.55,69,AED 0.00,0
+B003WOGCVC,"Tyrrells Mature Cheddar & Chives Crisps, 150g",UNKNOWN,"0.00%",AED 0.00,0,36,"0.00%",0.00,,,,,,
+B003UMM6RK,"Patak's Korma Paste 290 gms","Patak'S","0.00%",AED 0.00,0,,"0.00%",0.00,AED 524.75,25,AED 524.75,25,AED 0.00,0
+B003UMIZ4I,"Blue Dragon Oriental Chicken Noodle Wok, 65 g","Blue Dragon","0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 23.78,1,AED 0.00,0
+B003UMH34G,"Patak'S Mango Chutney, 340 g",UNKNOWN,"0.00%",AED 0.00,0,1,"0.00%",0.00,,,,,,
+B003UMH1X4,"Blue Dragon Fish Sauce, 150 Ml","Blue Dragon","0.00%",AED 0.00,0,36,"0.00%",0.00,AED 47.00,4,AED 202.16,16,AED 0.00,0
+B003UMH1MK,"Blue Dragon Sweet Chilli Chicken Noodle Wok, 76 g","Blue Dragon","0.00%",AED 0.00,0,,"0.00%",0.00,AED 94.80,5,AED 94.80,5,AED 0.00,0
+B003TJATC8,"Sb Golden Curry Medium Hot 220 G","S&B","0.00%",AED 0.00,0,54,"0.00%",0.00,,,,,,
+B0034TOU8W,"Président Queso Punta de Brie, 200g",UNKNOWN,"0.00%",AED 0.00,0,84,"0.00%",0.00,,,,,,
+B002E2N7LQ,"Jordans Crnbrry Apple Frusli Bar 6 X 30Gms",Jordans,"0.00%",AED 0.00,0,6,"0.00%",0.00,,,,,,
+B002E2N3FG,"Patak'S Lime Pickle, 283 G",UNKNOWN,"0.00%",AED 0.00,0,,"0.00%",0.00,"AED 1,329.28",62,"AED 1,329.28",62,AED 0.00,0
+B002E2N2QG,"BLUE DRAGON LIGHT COCONUT MILK",UNKNOWN,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 90.35,5,AED 0.00,0
+B002E2LTCU,"Jordans Organic Porridge 750 gmms",Jordans,"100.00%",AED 0.00,0,0,"0.00%",0.00,AED 0.00,0,AED 183.42,6,AED 0.00,0
+B002E2LRQS,"Rubicon Sparkling Pomegranate Drink - 330ml | Exotic Fizzy Pomegranate Drink | Made with Real Fruit Juice | Reduced Sugar | Vegan & Vegetarian Friendly | Handpicked Pomegranates | Made in UK",Rubicon,"0.00%",AED 0.00,0,206,"0.00%",0.00,,,,,,
+B002E2K1HE,"Jordans Blueberry Frusli Bar 6 X 30 Gms","Jordan River","0.00%",AED 0.00,0,5,"0.00%",0.00,,,,,,
+B002E2JXTG,"Patak'S Tikka Spice Marinade, 300 G","Patak'S","0.00%",AED 0.00,0,,"0.00%",0.00,"AED 2,053.49",97,"AED 2,142.13",101,AED 0.00,0
+B002E2HXKM,"Jordans Country Crisp Raisin 500 gms",UNKNOWN,"0.00%",AED 0.00,0,70,"0.00%",0.00,,,,,,
+B00292SZIG,"Ryvita Crackerbread Original - 200 gm",UNKNOWN,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,AED 882.57,73,AED 0.00,0
+B001LNCKSK,"President Camembert Cheese 250 g",Président,"0.00%",AED 0.00,0,72,"0.00%",0.00,,,,,,
+B001E1CWM8,"Fisherman's Friend Cherry Lozenges 25 g","Fisherman's Friend","0.00%",AED 0.00,0,96,"0.00%",0.00,AED 0.00,0,AED 6.90,1,AED 0.00,0
+B001E1CW7S,"Fisherman's Friend Sugar-Free Original Menthol and Eucalyptus Lozenges 25 g","Fisherman's Friend","0.00%",AED 0.00,0,60,"0.00%",0.00,AED 0.00,0,AED 396.15,57,AED 0.00,0
+B000YBN4C6,"Blue Dragon White Rice Vinegar 150 ml",UNKNOWN,"0.00%",AED 0.00,0,,"0.00%",0.00,AED 0.00,0,"AED 2,436.50",110,AED 0.00,0
+B000WD3PZM,"Kikkoman Panko Bread Crumbs 227 G",Kikkoman,"100.00%",AED 0.00,0,60,"0.00%",0.00,AED 98.45,5,AED 327.36,16,AED 19.69,1
