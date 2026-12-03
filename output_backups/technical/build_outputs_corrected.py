@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import glob
+import csv
 import os
 import re
 import json
@@ -12,10 +13,13 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parent
-DATA = ROOT / ".input_data"
+ROOT = Path(__file__).resolve().parents[2]
+DATA = Path(os.environ.get("RUBICORN_DATA", ROOT / ".input_data"))
+OUTPUT = ROOT / "output_package"
+REFERENCE = ROOT / "output_backups" / "technical" / "input_data"
 SOURCE_AUDIT = []
 MERGE_AUDIT = []
+BRAND_FILTER_AUDIT = []
 
 
 def money(s):
@@ -60,7 +64,12 @@ def make_rows(channel, key, dates, source_file, source_family, source_classifica
 
 
 def audit_source(path, family, classification, raw_rows, included_rows, status="processed", reason=""):
-    SOURCE_AUDIT.append({"source_file": str(path.relative_to(ROOT)) if Path(path).is_absolute() else str(path),
+    source_path = Path(path)
+    try:
+        source_name = str(source_path.relative_to(ROOT)) if source_path.is_absolute() else str(source_path)
+    except ValueError:
+        source_name = str(source_path)
+    SOURCE_AUDIT.append({"source_file": source_name,
                          "source_family": family, "classification": classification,
                          "raw_rows": int(raw_rows), "included_rows": int(included_rows),
                          "status": status, "reason": reason})
@@ -271,7 +280,87 @@ def render(d, filename, columns):
     out = pd.DataFrame(index=d.index)
     for col in columns:
         src = common.get(col, col); out[col] = d[src] if src in d else np.nan
-    out.to_csv(ROOT / filename, index=False)
+    out.to_csv(OUTPUT / filename, index=False)
+
+
+def filter_rubicon_brand(d):
+    """Keep only confidently identified Rubicon rows before derived metrics."""
+    normalized = d["brand"].astype("string").str.strip().str.casefold()
+    categories = np.select(
+        [normalized.eq("rubicon").fillna(False).to_numpy(),
+         (normalized.isna() | normalized.eq("")).fillna(False).to_numpy()],
+        ["Rubicon", "Missing/blank brand"], default="Other brand"
+    )
+    audit = pd.DataFrame({"category": categories}).value_counts().rename("rows").reset_index()
+    BRAND_FILTER_AUDIT.extend(audit.to_dict("records"))
+    excluded = d.loc[categories != "Rubicon", ["channel", "key", "date", "brand", "product_name"]].copy()
+    excluded["category"] = categories[categories != "Rubicon"]
+    excluded.to_csv(OUTPUT / "rubicon_excluded_brand_records.csv", index=False)
+    return d.loc[normalized.eq("rubicon")].copy()
+
+
+def apply_sample_formatting(filename, sample_filename):
+    """Apply only unambiguous missing-numeric formatting from the reference CSV."""
+    protected = {
+        "asin", "brand", "product_sub_category", "product_name", "product_category", "pack_type", "pack_size",
+        "sku", "fnsku", "condition", "store", "sales_channel", "date", "oos_date", "stock_status",
+        "campaign_name", "campaign_type", "portfolio_name", "country", "_key", "_sap", "barcode",
+        "truebell_sap_code", "emami_sap_code", "vc_availability_status",
+    }
+
+    def is_missing(value):
+        return value is None or value.strip() == "" or value.strip().casefold() == "nan"
+
+    stats = {}
+    with (REFERENCE / sample_filename).open(newline="", encoding="utf-8-sig") as handle:
+        sample = csv.DictReader(handle)
+        for column in sample.fieldnames:
+            stats[column] = {"missing": 0, "zero": 0, "all_numeric": True}
+        for row in sample:
+            for column in sample.fieldnames:
+                value = row.get(column, "")
+                if is_missing(value):
+                    stats[column]["missing"] += 1
+                    continue
+                if value.strip() in {"0", "0.0", "0.00"}:
+                    stats[column]["zero"] += 1
+                try:
+                    numeric_value = value.replace("AED", "").replace("%", "").replace(",", "").strip()
+                    float(numeric_value)
+                except (TypeError, ValueError):
+                    stats[column]["all_numeric"] = False
+
+    audit = []
+    with (OUTPUT / filename).open(newline="", encoding="utf-8-sig") as handle:
+        output = csv.DictReader(handle)
+        columns = output.fieldnames
+        rows = list(output)
+    for column in columns:
+        s = stats.get(column, {"missing": 0, "zero": 0, "all_numeric": False})
+        if column in protected:
+            decision = "preserve_non_numeric_or_identifier"
+        elif s["all_numeric"] and s["zero"] > 0 and s["missing"] == 0:
+            decision = "fill_missing_with_0.0"
+        elif s["all_numeric"] and s["zero"] > 0 and s["missing"] > 0:
+            decision = "ambiguous_preserve"
+        else:
+            decision = "preserve"
+        filled = 0
+        if decision == "fill_missing_with_0.0":
+            for row in rows:
+                if is_missing(row.get(column, "")):
+                    row[column] = "0.0"
+                    filled += 1
+        audit.append({"output_file": filename, "column": column, "decision": decision,
+                      "sample_missing_count": s["missing"], "sample_zero_count": s["zero"],
+                      "filled_output_cells": filled})
+
+    temporary = OUTPUT / (filename + ".formatting.tmp")
+    with temporary.open("w", newline="", encoding="utf-8") as handle:
+        writer = csv.DictWriter(handle, fieldnames=columns)
+        writer.writeheader(); writer.writerows(rows)
+    temporary.replace(OUTPUT / filename)
+    return audit
 
 
 def final_validation(d, inv_detail, sales_detail, ads_detail, anomalies, paths):
@@ -279,12 +368,12 @@ def final_validation(d, inv_detail, sales_detail, ads_detail, anomalies, paths):
     lines = ["# Final Validation Report", "", f"Generated: {datetime.now().astimezone().isoformat()}", "",
              "## File validation", "", "| File | Exists | Rows | Columns | Reference columns |", "|---|---|---:|---:|---|"]
     for name, ref in paths:
-        out = ROOT / name; cols = pd.read_csv(out, nrows=0).columns.tolist(); refcols = pd.read_csv(ROOT / ref, nrows=0).columns.tolist()
+        out = OUTPUT / name; cols = pd.read_csv(out, nrows=0).columns.tolist(); refcols = pd.read_csv(REFERENCE / ref, nrows=0).columns.tolist()
         lines.append(f"| `{name}` | {'PASS' if out.exists() else 'FAIL'} | {len(pd.read_csv(out)):,} | {len(cols)} | {'PASS' if cols == refcols else 'FAIL'} |")
     lines += ["", "## Target-grain validation", "", "| Output grain | Rows | Unique keys | Duplicate rows | Missing keys/dates | Status |", "|---|---:|---:|---:|---|---|"]
     dup = int(d.duplicated(key).sum()); missing = int(d[key].isna().any(axis=1).sum())
     for name, _ in paths:
-        n = len(pd.read_csv(ROOT / name)); lines.append(f"| sales_channel + asin + date | {n:,} | {d[key].drop_duplicates().shape[0]:,} | {dup:,} | {missing:,} | {'PASS' if dup == 0 and missing == 0 else 'FAIL'} |")
+        n = len(pd.read_csv(OUTPUT / name)); lines.append(f"| sales_channel + asin + date | {n:,} | {d[key].drop_duplicates().shape[0]:,} | {dup:,} | {missing:,} | {'PASS' if dup == 0 and missing == 0 else 'FAIL'} |")
     lines += ["", "## Source coverage", "", f"- Files discovered/processed or classified: {len(SOURCE_AUDIT):,}", f"- Successfully processed: {sum(x['status']=='processed' for x in SOURCE_AUDIT):,}", f"- Skipped: {sum(x['status']=='skipped' for x in SOURCE_AUDIT):,}", f"- Failed: {sum(x['status']=='failed' for x in SOURCE_AUDIT):,}", f"- Source rows read: {sum(x['raw_rows'] for x in SOURCE_AUDIT):,}", f"- Source rows included in parsed details: {sum(x['included_rows'] for x in SOURCE_AUDIT):,}", "", "Required source checks:"]
     xlsx = [x for x in SOURCE_AUDIT if x["source_file"].lower().endswith(".xlsx") and "Noon Core Inventory" in x["source_file"]]
     anomaly = [x for x in SOURCE_AUDIT if "inv(1p)_21oct.csv" in x["source_file"]]
@@ -292,9 +381,13 @@ def final_validation(d, inv_detail, sales_detail, ads_detail, anomalies, paths):
     xlsx_rows = inv_detail[inv_detail.source_file.astype(str).str.lower().str.endswith(".xlsx")]
     xlsx_keys = set(("Noon", str(k), str(dt)) for k, dt in xlsx_rows[["key", "date"]].astype(str).drop_duplicates().itertuples(index=False, name=None))
     prior = sorted((ROOT / "output_backups").glob("*/inventory_combined.csv")); old_keys = set()
-    if prior:
-        old = pd.read_csv(prior[0], usecols=["sales_channel", "asin", "date"], dtype=str)
+    for prior_file in prior:
+        try:
+            old = pd.read_csv(prior_file, usecols=["sales_channel", "asin", "date"], dtype=str)
+        except ValueError:
+            continue
         old_keys = set(map(tuple, old[["sales_channel", "asin", "date"]].drop_duplicates().itertuples(index=False, name=None)))
+        break
     old_missing = len((xlsx_keys - old_keys) & new_keys)
     anomaly_keys = set(map(tuple, anomalies[["key", "date"]].astype(str).drop_duplicates().itertuples(index=False, name=None)))
     valid_inv_keys = set(map(tuple, inv_detail.loc[inv_detail.included_in_main_output == True, ["key", "date"]].astype(str).drop_duplicates().itertuples(index=False, name=None)))
@@ -320,7 +413,11 @@ def final_validation(d, inv_detail, sales_detail, ads_detail, anomalies, paths):
             counts = sub.groupby(["key", "date"]).size().sort_values(ascending=False); sample = counts.index[0]
             lines.append(f"| {ch} | `{sample[0]}` / `{sample[1].date()}` | {int(counts.iloc[0])} | `inventory_detail_audit.csv` |")
     lines += ["", "- Samples demonstrate warehouse multiplicity for Noon/Noon Minutes, SKU-variant aggregation for Seller Central, and the standard Vendor Central path.", "- Noon Core XLSX is represented in the source audit and detail audit.", "- The anomalous 1P file is represented in `unclassified_1p_inventory_detail.csv`, with no automatic channel mapping.", "", "## Final status", "", f"**{'PASS' if dup == 0 and missing == 0 and sum(1 for x in SOURCE_AUDIT if x['status']=='failed') == 0 and old_missing == 74 else 'NEEDS REVIEW'}** — target grain, source classification, missing-XLSX coverage, and numeric reconciliation checks are complete. Any numeric FAIL rows above identify unresolved source-definition or reconciliation differences.", ""]
-    (ROOT / "validation_report_final.md").write_text("\n".join(lines), encoding="utf-8")
+    lines += ["", "## Rubicon brand filter", "", "| Category | Rows |", "|---|---:|"]
+    for item in BRAND_FILTER_AUDIT:
+        lines.append(f"| {item['category']} | {item['rows']:,} |")
+    lines += ["", "- Brand matching uses `brand.strip().casefold() == 'rubicon'`.", "- Missing/blank and other-brand rows are excluded from all three outputs.", ""]
+    (OUTPUT / "validation_report_final.md").write_text("\n".join(lines), encoding="utf-8")
 
 
 def write_validation(d, inv_detail, sales_detail, ads_detail, anomalies):
@@ -330,12 +427,13 @@ def write_validation(d, inv_detail, sales_detail, ads_detail, anomalies):
     for ch, g in d.groupby("sales_channel"):
         lines.append(f"| {ch} | {g.total_sales.sum(min_count=1):,.2f} | {g.total_units.sum(min_count=1):,.0f} | {g.ads_sales.sum(min_count=1):,.2f} | {g.ads_spend.sum(min_count=1):,.2f} |")
     lines += ["", "## Notes", "", "- Inventory quantities are aggregated across warehouses/SKU variants before joining.", "- Unavailable ad metrics remain null; reported zeros remain zero.", "- Organic sales are calculated only for comparable Noon Minutes sales/ad measures.", "- The anomalous 21 October 1P inventory remains explicitly unclassified and excluded from main outputs.", ""]
-    (ROOT / "pipeline_validation_corrected.md").write_text("\n".join(lines), encoding="utf-8")
+    (OUTPUT / "pipeline_validation_corrected.md").write_text("\n".join(lines), encoding="utf-8")
 
 
 def main():
-    global SOURCE_AUDIT, MERGE_AUDIT
-    SOURCE_AUDIT = []; MERGE_AUDIT = []
+    global SOURCE_AUDIT, MERGE_AUDIT, BRAND_FILTER_AUDIT
+    SOURCE_AUDIT = []; MERGE_AUDIT = []; BRAND_FILTER_AUDIT = []
+    OUTPUT.mkdir(parents=True, exist_ok=True)
     noon_inv, noon_detail = load_noon_inventory("Noon"); minute_inv, minute_detail = load_noon_inventory("Noon Minutes")
     vendor_inv, vendor_detail, anomalies = load_amazon_inventory(False); seller_inv, seller_detail, _ = load_amazon_inventory(True)
     inv = pd.concat([noon_inv, minute_inv, vendor_inv, seller_inv], ignore_index=True, sort=False)
@@ -350,6 +448,8 @@ def main():
         if c + "_sales" in d: d[c] = d[c].fillna(d[c + "_sales"])
     for c in ["product_name", "brand", "product_category", "product_sub_category", "campaign_name", "campaign_type", "portfolio_name", "sku", "fnsku", "condition", "store"]:
         if c not in d: d[c] = np.nan
+    # Apply the brand restriction before any derived metrics or report rendering.
+    d = filter_rubicon_brand(d)
     d["pack_size"] = d.product_name.map(pack_size)
     for c in ["ads_sales", "ads_unit_sold", "ads_spend", "impressions", "clicks"]: d[c] = pd.to_numeric(d[c], errors="coerce")
     d["ctr"] = np.where(d.impressions > 0, d.clicks / d.impressions * 100, np.nan); d["cpc"] = np.where(d.clicks > 0, d.ads_spend / d.clicks, np.nan)
@@ -357,18 +457,23 @@ def main():
     d["sales_channel"] = d.channel
     d["organic_sale"] = np.nan; comparable = (d.sales_channel == "Noon Minutes") & d.total_sales.notna() & d.ads_sales.notna(); d.loc[comparable, "organic_sale"] = d.loc[comparable, "total_sales"] - d.loc[comparable, "ads_sales"]
     d = calendar_metrics(d); d["asin"] = d.key; d["country"] = "ae"
-    inv_cols = pd.read_csv(ROOT / "inventory_output (1).csv", nrows=0).columns.tolist(); rev_cols = pd.read_csv(ROOT / "revenue_output (1).csv", nrows=0).columns.tolist(); mkt_cols = pd.read_csv(ROOT / "marketing_output (1).csv", nrows=0).columns.tolist()
+    inv_cols = pd.read_csv(REFERENCE / "inventory_output (1).csv", nrows=0).columns.tolist(); rev_cols = pd.read_csv(REFERENCE / "revenue_output (1).csv", nrows=0).columns.tolist(); mkt_cols = pd.read_csv(REFERENCE / "marketing_output (1).csv", nrows=0).columns.tolist()
     stamp = datetime.now().strftime("%Y%m%d_%H%M%S")
     backup = ROOT / "output_backups" / stamp; backup.mkdir(parents=True, exist_ok=True)
     for old in ["inventory_combined.csv", "revenue_combined.csv", "marketing_combined.csv"]:
-        p = ROOT / old
+        p = OUTPUT / old
         if p.exists(): p.replace(backup / old)
     render(d, "inventory_combined.csv", inv_cols); render(d, "revenue_combined.csv", rev_cols); render(d, "marketing_combined.csv", mkt_cols)
-    inv_detail.to_csv(ROOT / "inventory_detail_audit.csv", index=False); sales_detail.to_csv(ROOT / "sales_detail_audit.csv", index=False); ads_detail.to_csv(ROOT / "ads_detail_audit.csv", index=False); anomalies.to_csv(ROOT / "unclassified_1p_inventory_detail.csv", index=False)
-    pd.DataFrame(SOURCE_AUDIT).to_csv(ROOT / "source_audit.csv", index=False)
-    pd.DataFrame(MERGE_AUDIT).to_csv(ROOT / "merge_audit.csv", index=False)
+    formatting_audit = []
+    formatting_audit += apply_sample_formatting("inventory_combined.csv", "inventory_output (1).csv")
+    formatting_audit += apply_sample_formatting("revenue_combined.csv", "revenue_output (1).csv")
+    formatting_audit += apply_sample_formatting("marketing_combined.csv", "marketing_output (1).csv")
+    pd.DataFrame(formatting_audit).to_csv(OUTPUT / "rubicon_sample_formatting_audit.csv", index=False)
+    inv_detail.to_csv(OUTPUT / "inventory_detail_audit.csv", index=False); sales_detail.to_csv(OUTPUT / "sales_detail_audit.csv", index=False); ads_detail.to_csv(OUTPUT / "ads_detail_audit.csv", index=False); anomalies.to_csv(OUTPUT / "unclassified_1p_inventory_detail.csv", index=False)
+    pd.DataFrame(SOURCE_AUDIT).to_csv(OUTPUT / "source_audit.csv", index=False)
+    pd.DataFrame(MERGE_AUDIT).to_csv(OUTPUT / "merge_audit.csv", index=False)
     final_validation(d, inv_detail, sales_detail, ads_detail, anomalies, [("inventory_combined.csv", "inventory_output (1).csv"), ("revenue_combined.csv", "revenue_output (1).csv"), ("marketing_combined.csv", "marketing_output (1).csv")])
-    print(f"Built candidate outputs: {len(d):,} aggregate rows")
+    print(f"Built Rubicon-only outputs: {len(d):,} aggregate rows")
 
 
 if __name__ == "__main__": main()
