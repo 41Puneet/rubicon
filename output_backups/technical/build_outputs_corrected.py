@@ -99,7 +99,8 @@ def aggregate_inventory(df):
         "afn_warehouse_quantity", "afn_fulfillable_quantity", "afn_unsellable_quantity", "afn_reserved_quantity",
         "afn_total_quantity", "per_unit_volume", "afn_inbound_working_quantity", "afn_inbound_shipped_quantity",
         "afn_inbound_receiving_quantity", "afn_researching_quantity", "afn_reserved_future_supply",
-        "afn_future_supply_buyable", "vendor_confirmation_pct", "receive_fill_rate", "overall_vendor_lead_time_days",
+        "afn_future_supply_buyable", "afn_fc_transfer_quantity", "reserved_fc_transfers",
+        "vendor_confirmation_pct", "receive_fill_rate", "overall_vendor_lead_time_days",
     ] if c in df.columns]
     aggregations = {c: sum_min_count for c in additive}
     for c in ["barcode", "product_name", "brand", "product_category", "product_sub_category", "store"]:
@@ -157,7 +158,11 @@ def load_amazon_inventory(is_3p):
                           afn_warehouse_quantity=number(d["afn-warehouse-quantity"]), afn_fulfillable_quantity=number(d["afn-fulfillable-quantity"]),
                           afn_unsellable_quantity=number(d["afn-unsellable-quantity"]), afn_reserved_quantity=number(d["afn-reserved-quantity"]),
                           afn_total_quantity=number(d["afn-total-quantity"]), per_unit_volume=number(d["per-unit-volume"]),
-                          available_inventory=number(d["afn-onhand-buyable-quantity"]))
+                          afn_fc_transfer_quantity=number(d["afn-fc-transfer-quantity"]),
+                          reserved_fc_transfers=number(d["afn-fc-transfer-quantity"]),
+                          # Amazon's available stock for DOS is fulfillable stock plus
+                          # units currently moving between fulfillment centers.
+                          available_inventory=number(d["afn-fulfillable-quantity"]) + number(d["afn-fc-transfer-quantity"]))
         else:
             raw = pd.read_csv(f, dtype=str, encoding_errors="replace")
             if {"asin", "sku", "fnsku", "afn-onhand-buyable-quantity"}.issubset(raw.columns):
@@ -167,7 +172,9 @@ def load_amazon_inventory(is_3p):
                               afn_warehouse_quantity=number(raw["afn-warehouse-quantity"]), afn_fulfillable_quantity=number(raw["afn-fulfillable-quantity"]),
                               afn_unsellable_quantity=number(raw["afn-unsellable-quantity"]), afn_reserved_quantity=number(raw["afn-reserved-quantity"]),
                               afn_total_quantity=number(raw["afn-total-quantity"]), per_unit_volume=number(raw["per-unit-volume"]),
-                              available_inventory=number(raw["afn-onhand-buyable-quantity"]))
+                              afn_fc_transfer_quantity=number(raw["afn-fc-transfer-quantity"]),
+                              reserved_fc_transfers=number(raw["afn-fc-transfer-quantity"]),
+                              available_inventory=number(raw["afn-fulfillable-quantity"]) + number(raw["afn-fc-transfer-quantity"]))
                 anomalies.append(x); audit_source(Path(f), family, "1P anomalous Amazon inventory", len(raw), len(x), "processed", "excluded from main outputs; business channel unconfirmed")
                 continue
             d = pd.read_csv(f, skiprows=1, dtype=str, encoding_errors="replace")
@@ -198,6 +205,9 @@ def load_sales():
     for channel, root in [("Noon", "noon_core/noon_core/Sales/**/*.csv"), ("Noon Minutes", "noon_minutes - Copy/noon_minutes/Sales/**/*.csv")]:
         for f in glob.glob(str(DATA / root), recursive=True):
             d = pd.read_csv(f, dtype=str, encoding_errors="replace")
+            if not {"zsku", "Date", "Revenue", "Qty"}.issubset(d.columns):
+                audit_source(Path(f), channel, f"{channel} sales", len(d), 0, "skipped", "file is not a materialized sales CSV (likely Git-LFS pointer or unexpected schema)")
+                continue
             x = make_rows(channel, d["zsku"], d["Date"], f, channel, f"{channel} sales", total_sales=money(d["Revenue"]), total_units=number(d["Qty"]),
                           product_name=d["Title"], brand=d["Brand"], product_category=d["Category"], product_sub_category=d["Sub-Type"])
             rows.append(x); details.append(x); audit_source(Path(f), channel, f"{channel} sales", len(d), len(x))
@@ -281,6 +291,77 @@ def render(d, filename, columns):
     for col in columns:
         src = common.get(col, col); out[col] = d[src] if src in d else np.nan
     out.to_csv(OUTPUT / filename, index=False)
+
+
+def write_inventory_calculation_audit(d, inv_detail):
+    """Write row-level evidence for the AFN inventory and all dependent metrics."""
+    audit = d[["channel", "key", "date", "product_name", "brand", "available_inventory",
+               "afn_fc_transfer_quantity", "afn_fulfillable_quantity", "daily_avg_units",
+               "dos", "sell_through", "stock_status", "in_stock_flag",
+               "cumulative_instock_days", "oos_date"]].copy()
+    audit.insert(0, "audit_scope", "final_output")
+    audit.insert(5, "source_file", np.nan)
+    audit["included_in_main_output"] = True
+    seller = audit["channel"].eq("Seller Central")
+    audit["formula_rule"] = np.where(seller, "AFN FC transfer + AFN fulfillable", "source-native channel inventory")
+    audit["available_inventory_recalculated"] = audit["available_inventory"]
+    audit.loc[seller, "available_inventory_recalculated"] = (
+        audit.loc[seller, "afn_fc_transfer_quantity"] + audit.loc[seller, "afn_fulfillable_quantity"]
+    )
+    audit["available_inventory_difference"] = (
+        audit["available_inventory"] - audit["available_inventory_recalculated"]
+    )
+    audit["available_inventory_check"] = np.where(
+        seller,
+        np.where(audit["available_inventory_difference"].abs().fillna(0).le(1e-9), "PASS", "FAIL"),
+        "NOT_APPLICABLE",
+    )
+    audit["dos_recalculated"] = np.where(
+        audit["daily_avg_units"].gt(0),
+        audit["available_inventory"] / audit["daily_avg_units"],
+        np.nan,
+    )
+    audit["dos_difference"] = audit["dos"] - audit["dos_recalculated"]
+    audit["dos_check"] = np.where(
+        audit["dos"].isna() & audit["dos_recalculated"].isna(), "PASS",
+        np.where(audit["dos_difference"].abs().fillna(0).le(1e-9), "PASS", "FAIL"),
+    )
+    audit["sell_through_recalculated"] = np.where(
+        (audit["available_inventory"] + d["total_units"]) > 0,
+        d["total_units"] / (audit["available_inventory"] + d["total_units"]),
+        np.nan,
+    )
+    audit["sell_through_difference"] = audit["sell_through"] - audit["sell_through_recalculated"]
+    audit["sell_through_check"] = np.where(
+        audit["sell_through"].isna() & audit["sell_through_recalculated"].isna(), "PASS",
+        np.where(audit["sell_through_difference"].abs().fillna(0).le(1e-9), "PASS", "FAIL"),
+    )
+    audit.insert(audit.columns.get_loc("daily_avg_units"), "total_units_last_30_days", d["daily_avg_units"] * 30.0)
+
+    # Include source-grain rows as well, so the AFN formula can be checked even
+    # when a row is later excluded by the Rubicon brand filter.
+    source = inv_detail.loc[inv_detail["channel"].eq("Seller Central")].copy()
+    if not source.empty:
+        source_audit = pd.DataFrame({
+            "audit_scope": "seller_central_source",
+            "channel": source["channel"], "key": source["key"], "date": source["date"],
+            "product_name": source.get("product_name"), "brand": source.get("brand"),
+            "source_file": source["source_file"],
+            "available_inventory": source["available_inventory"],
+            "afn_fc_transfer_quantity": source["afn_fc_transfer_quantity"],
+            "afn_fulfillable_quantity": source["afn_fulfillable_quantity"],
+        })
+        source_audit["formula_rule"] = "AFN FC transfer + AFN fulfillable"
+        source_audit["available_inventory_recalculated"] = source_audit["afn_fc_transfer_quantity"] + source_audit["afn_fulfillable_quantity"]
+        source_audit["available_inventory_difference"] = source_audit["available_inventory"] - source_audit["available_inventory_recalculated"]
+        source_audit["available_inventory_check"] = np.where(source_audit["available_inventory_difference"].abs().fillna(0).le(1e-9), "PASS", "FAIL")
+        source_audit["included_in_main_output"] = source["included_in_main_output"].to_numpy()
+        for col in audit.columns:
+            if col not in source_audit:
+                source_audit[col] = np.nan
+        source_audit = source_audit[audit.columns]
+        audit = pd.concat([audit, source_audit], ignore_index=True)
+    audit.to_csv(OUTPUT / "available_inventory_audit.csv", index=False)
 
 
 def filter_rubicon_brand(d):
@@ -457,6 +538,7 @@ def main():
     d["sales_channel"] = d.channel
     d["organic_sale"] = np.nan; comparable = (d.sales_channel == "Noon Minutes") & d.total_sales.notna() & d.ads_sales.notna(); d.loc[comparable, "organic_sale"] = d.loc[comparable, "total_sales"] - d.loc[comparable, "ads_sales"]
     d = calendar_metrics(d); d["asin"] = d.key; d["country"] = "ae"
+    write_inventory_calculation_audit(d, inv_detail)
     inv_cols = pd.read_csv(REFERENCE / "inventory_output (1).csv", nrows=0).columns.tolist(); rev_cols = pd.read_csv(REFERENCE / "revenue_output (1).csv", nrows=0).columns.tolist(); mkt_cols = pd.read_csv(REFERENCE / "marketing_output (1).csv", nrows=0).columns.tolist()
     stamp = datetime.now().strftime("%Y%m%d_%H%M%S")
     backup = ROOT / "output_backups" / stamp; backup.mkdir(parents=True, exist_ok=True)
