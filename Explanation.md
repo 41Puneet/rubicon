@@ -14,6 +14,12 @@ The final reports are prepared at one row per:
 
 `Sales Channel + ASIN/SKU + Date`
 
+For readability, the main identifying columns are placed first in each output:
+
+`date`, `brand`, `sku`, `asin`, `product_name`, `country`
+
+All other existing columns are retained after these priority columns.
+
 This prevents multiple warehouse rows, SKU variants, or advertising campaign rows from creating duplicate records after combining the data.
 
 ## 2. Source data used
@@ -159,16 +165,15 @@ For other channels, or when either sales value is unavailable, `organic_sale` is
 
 Examples of recognized patterns include `500ml`, `1l`, `250g`, and `2kg`.
 
-### Last-30-day sales and DOS
+### Monthly sales and DOS
 
-For each product and channel, the code looks at the current date and the previous 29 days:
+For each product, channel, and calendar month:
 
-- `sales_coverage_days = number of distinct dates with sales in the 30-day window`
-- `total_units_last_30_days = sum of units in the 30-day window`
-- `daily_avg_units = total_units_last_30_days / 30`
+- `sales_coverage_days = number of distinct observed dates in the month`
+- `daily_avg_units = total_units_sold / days_in_month`
 - `DOS = available_inventory / daily_avg_units`
 
-DOS is calculated only when available inventory exists and the daily average units are greater than zero.
+`days_in_month` is the calendar number of days for the row's month. DOS is calculated only when available inventory exists and the average daily units are greater than zero.
 
 ### Sell-through
 

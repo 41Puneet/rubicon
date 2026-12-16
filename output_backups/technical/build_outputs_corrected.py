@@ -263,15 +263,14 @@ def load_ads():
 def calendar_metrics(d):
     d = d.sort_values(["channel", "key", "date"]).reset_index(drop=True)
     d["sales_coverage_days"] = np.nan; d["daily_avg_units"] = np.nan; d["dos"] = np.nan
-    for (_, _), idx in d.groupby(["channel", "key"], sort=False).groups.items():
-        sub = d.loc[idx].sort_values("date")
-        sales = sub.set_index("date")["total_units"].groupby(level=0).sum()
-        for i in sub.index:
-            end = d.at[i, "date"]; start = end - pd.Timedelta(days=29)
-            window = sales[(sales.index >= start) & (sales.index <= end)]
-            d.at[i, "sales_coverage_days"] = len(window.index.unique()); d.at[i, "daily_avg_units"] = window.sum() / 30.0
-            if pd.notna(d.at[i, "available_inventory"]) and d.at[i, "daily_avg_units"] > 0:
-                d.at[i, "dos"] = d.at[i, "available_inventory"] / d.at[i, "daily_avg_units"]
+    d["days_in_month"] = d.date.dt.days_in_month
+    d["year_month"] = d.date.dt.to_period("M")
+    monthly_units = d.groupby(["channel", "key", "year_month"], dropna=False)["total_units"].transform("sum")
+    d["daily_avg_units"] = monthly_units / d["days_in_month"]
+    d["sales_coverage_days"] = d.groupby(["channel", "key", "year_month"], dropna=False)["date"].transform("nunique")
+    valid_dos = d["available_inventory"].notna() & d["daily_avg_units"].gt(0)
+    d.loc[valid_dos, "dos"] = d.loc[valid_dos, "available_inventory"] / d.loc[valid_dos, "daily_avg_units"]
+    d = d.drop(columns=["year_month", "days_in_month"])
     d["sell_through"] = np.where((d.available_inventory + d.total_units) > 0, d.total_units / (d.available_inventory + d.total_units), np.nan)
     d["stock_status"] = np.select([d.available_inventory.isna(), d.available_inventory.le(0), d.dos.lt(7), d.dos.gt(60)], ["Unknown", "Out of Stock", "Low Stock", "Overstock"], default="Healthy")
     d.loc[d.available_inventory.isna(), "stock_status"] = np.nan; d["in_stock_flag"] = np.where(d.available_inventory.notna(), (d.available_inventory > 0).astype(float), np.nan)
@@ -290,6 +289,10 @@ def render(d, filename, columns):
     out = pd.DataFrame(index=d.index)
     for col in columns:
         src = common.get(col, col); out[col] = d[src] if src in d else np.nan
+    priority = ["date", "brand", "sku", "asin", "product_name", "country"]
+    ordered = [col for col in priority if col in out.columns]
+    ordered += [col for col in out.columns if col not in ordered]
+    out = out[ordered]
     out.to_csv(OUTPUT / filename, index=False)
 
 
@@ -336,7 +339,7 @@ def write_inventory_calculation_audit(d, inv_detail):
         audit["sell_through"].isna() & audit["sell_through_recalculated"].isna(), "PASS",
         np.where(audit["sell_through_difference"].abs().fillna(0).le(1e-9), "PASS", "FAIL"),
     )
-    audit.insert(audit.columns.get_loc("daily_avg_units"), "total_units_last_30_days", d["daily_avg_units"] * 30.0)
+    audit.insert(audit.columns.get_loc("daily_avg_units"), "total_units_sold_for_month", d["daily_avg_units"] * d["date"].dt.days_in_month)
 
     # Include source-grain rows as well, so the AFN formula can be checked even
     # when a row is later excluded by the Rubicon brand filter.
@@ -450,7 +453,7 @@ def final_validation(d, inv_detail, sales_detail, ads_detail, anomalies, paths):
              "## File validation", "", "| File | Exists | Rows | Columns | Reference columns |", "|---|---|---:|---:|---|"]
     for name, ref in paths:
         out = OUTPUT / name; cols = pd.read_csv(out, nrows=0).columns.tolist(); refcols = pd.read_csv(REFERENCE / ref, nrows=0).columns.tolist()
-        lines.append(f"| `{name}` | {'PASS' if out.exists() else 'FAIL'} | {len(pd.read_csv(out)):,} | {len(cols)} | {'PASS' if cols == refcols else 'FAIL'} |")
+        lines.append(f"| `{name}` | {'PASS' if out.exists() else 'FAIL'} | {len(pd.read_csv(out)):,} | {len(cols)} | {'PASS' if set(cols) == set(refcols) else 'FAIL'} |")
     lines += ["", "## Target-grain validation", "", "| Output grain | Rows | Unique keys | Duplicate rows | Missing keys/dates | Status |", "|---|---:|---:|---:|---|---|"]
     dup = int(d.duplicated(key).sum()); missing = int(d[key].isna().any(axis=1).sum())
     for name, _ in paths:
